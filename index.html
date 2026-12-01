@@ -582,8 +582,8 @@ var BOARD = {"dateLabel": "Thursday, November 19, 2026", "gradedLine": "THURSDAY
   /* Crypto Top 5 stamp: a real-world instant — both time and date
      convert to the viewer's local rendering, date kept bold. */
   function cryptoStampHTML(){
-    var rawTime = "3:04 PM PT";
-    var rawDate = "Monday, November 30, 2026";
+    var rawTime = "3:05 PM PT";
+    var rawDate = "Tuesday, December 1, 2026";
     var dp = parseLongDate(rawDate);
     var tm = rawTime.match(/(\d{1,2}):(\d{2})\s*(AM|PM)/);
     if(!dp || !tm) return 'Prices as of ' + esc(rawTime) + ' on <strong style="color:var(--text)">' + esc(rawDate) + '</strong>.';
@@ -1381,10 +1381,10 @@ var BOARD = {"dateLabel": "Thursday, November 19, 2026", "gradedLine": "THURSDAY
      stood. The price-date line is its own element (class
      "price-date-line", data-price-date) so it can be updated on its
      own each trading day. */
-  var ROSTER_NOTE = "This roster was set on Tuesday, December 1, 2026, at the closing prices of Monday, November 30, 2026. The roster does not change until the next monthly reset, on Friday, January 1, 2027. The price on each card is refreshed every trading day to the latest official close.";
+  var ROSTER_NOTE = "This roster was set on Tuesday, December 1, 2026, at the closing prices of Tuesday, December 1, 2026. The roster does not change until the next monthly reset, on Friday, January 1, 2027. The price on each card is refreshed every trading day to the latest official close.";
   var PRICE_DATE_LINE = "Prices as of the closes of Tuesday, December 1, 2026.";
   /* Set at the December 1, 2026 monthly reset, at the closing prices
-     of Monday, November 30, 2026 — the price each roster name was
+     of Tuesday, December 1, 2026 — the price each roster name was
      set at. Rendered as its own element (class "set-price-line",
      data-set-price) on every LTIM card face, kept fully separate
      from the current price so the daily price refresh — which
@@ -2195,11 +2195,11 @@ var BOARD = {"dateLabel": "Thursday, November 19, 2026", "gradedLine": "THURSDAY
      renders blank. Prices bold, normal room text, no stamp inside
      the individual boxes (the stamp lives on the Top 5 panel only). */
   function cryptoTop5ListHTML(){
-    return '<p style="line-height:1.65">BTC (Bitcoin) <strong>$59,422.03</strong></p>'
-      + '<p style="margin-top:.25rem;line-height:1.65">ETH (Ethereum) <strong>$1,662.56</strong></p>'
-      + '<p style="margin-top:.25rem;line-height:1.65">XRP (Ripple) <strong>$0.9408</strong></p>'
-      + '<p style="margin-top:.25rem;line-height:1.65">SOL (Solana) <strong>$71.93</strong></p>'
-      + '<p style="margin-top:.25rem;line-height:1.65">DOGE (Dogecoin) <strong>$0.0591</strong></p>';
+    return '<p style="line-height:1.65">BTC (Bitcoin) <strong>$59,889.93</strong></p>'
+      + '<p style="margin-top:.25rem;line-height:1.65">ETH (Ethereum) <strong>$1,666.57</strong></p>'
+      + '<p style="margin-top:.25rem;line-height:1.65">XRP (Ripple) <strong>$0.9488</strong></p>'
+      + '<p style="margin-top:.25rem;line-height:1.65">SOL (Solana) <strong>$72.69</strong></p>'
+      + '<p style="margin-top:.25rem;line-height:1.65">DOGE (Dogecoin) <strong>$0.0588</strong></p>';
   }
 
   /* ---------- Crypto Currency ---------- */
