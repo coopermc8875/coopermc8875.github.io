@@ -1,11 +1,11 @@
 {
- "sessionDate": "2026-12-03",
- "dateLabel": "Thursday, December 3, 2026",
- "gradedLine": "THURSDAY, DECEMBER 3, 2026",
+ "sessionDate": "2026-12-04",
+ "dateLabel": "Friday, December 4, 2026",
+ "gradedLine": "FRIDAY, DECEMBER 4, 2026",
  "priceStamp": {
-  "checkedAtDateLabel": "Thursday, December 3, 2026",
-  "checkedAtTime": "5:39 AM PT",
-  "closeDateLabel": "Wednesday, December 2, 2026",
+  "checkedAtDateLabel": "Friday, December 4, 2026",
+  "checkedAtTime": "5:27 AM PT",
+  "closeDateLabel": "Thursday, December 3, 2026",
   "closeTime": "1:00 PM PT"
  },
  "sections": [
@@ -20,56 +20,31 @@
    "title": "SPY & QQQ",
    "plays": [
     {
-     "action": "SHORT",
-     "close": "$738.86",
-     "closeLabel": "Closed Wednesday at",
-     "exitRule": "Out at the close (1:00 PM PT) on Thursday, December 3, 2026.",
+     "action": "BUY",
+     "close": "$739.18",
+     "closeLabel": "Closed Thursday at",
+     "exitRule": "Out at the close (1:00 PM PT) on Friday, December 4, 2026.",
      "name": "SPDR S&P 500 ETF Trust",
      "ticker": "SPY",
-     "previous3": "Previous 3 (Wednesday, December 2) \u2014 10:30 AM PT \u2014 sellers won the hour, narrowly \u2014 upper wick 38.7%, closed at 61.3% of the hour's range \u00b7 11:30 AM PT \u2014 buyers won the hour \u2014 upper wick 47.1%, closed at 52.9% of the hour's range \u00b7 12:30 PM PT \u2014 sellers won the hour, hard \u2014 upper wick 87.5%, closed at 12.5% of the hour's range. Two indecisive hours, then the final hour gave back the whole afternoon and closed near its low \u2014 a rejection, not a stall.",
-     "read": "Wednesday's final hour rejected hard and the overnight tape ratifies it: futures broke lower into the morning and premarket sits at $729.82, down -1.22%, already below the 200-session average line at $734.17 \u2014 whether the cash session holds below that line is today's first question. Flagged openly: a gap this size means the short chases an already-moved open, so the confirm line, not the gap, is what makes it a working short. Shorting means we make money if the price goes down. It's a good short in my opinion. CONFIRM: the first hour stays below $738.86 (Wednesday's close) and breaks the premarket low area near $729.80 \u2014 the rejection is following through. KILL: an hourly close above $741.32 (Wednesday's high) \u2014 the rejection has failed and the short is done. Out at Thursday's close either way."
+     "previous3": "Previous 3 (Thursday, December 3) — 10:30 AM PT — sellers won the hour, narrowly — upper wick 30.8%, closed at 25.6% of the hour's range · 11:30 AM PT — buyers won the hour — upper wick 31.7%, closed at 68.3% of the hour's range · 12:30 PM PT — buyers won the hour — upper wick 25.1%, closed at 74.9% of the hour's range. After a soft first hour, buyers took the last two hours and closed the day near its highs — the opposite shape to Wednesday's final-hour rejection.",
+     "read": "Thursday's gap-down open was bought all day and the final three hours finished with buyers winning the last two and closing near the highs — and this morning's fade is the shallow one: premarket sits at $735.70, down -0.47%, still holding above the 200-session average at $734.43, the line this index has defended. A gap-down open on this tape was bought, hard, one session ago, and that lesson is priced into this call. Flagged openly: this call fights the overnight tape; if the first hour cannot hold the 200, the kill governs, no defending it. It's a good buy in my opinion. CONFIRM: the first hour holds above $734.43 (the 200-session average) and reclaims $739.18 (Thursday's close) — the fade is being bought like Thursday's was. KILL: an hourly close below $732.98 (Thursday's low) — the 200 has failed on a closing basis and the buy is done. Out at Friday's close either way."
     },
     {
      "action": "SHORT",
-     "close": "$666.26",
-     "closeLabel": "Closed Wednesday at",
-     "exitRule": "Out at the close (1:00 PM PT) on Thursday, December 3, 2026.",
+     "close": "$672.16",
+     "closeLabel": "Closed Thursday at",
+     "exitRule": "Out at the close (1:00 PM PT) on Friday, December 4, 2026.",
      "name": "Invesco QQQ Trust",
      "ticker": "QQQ",
-     "previous3": "Previous 3 (Wednesday, December 2) \u2014 10:30 AM PT \u2014 buyers won the hour \u2014 upper wick 33.5%, closed at 66.5% of the hour's range \u00b7 11:30 AM PT \u2014 buyers won the hour \u2014 upper wick 33.6%, closed at 66.4% of the hour's range \u00b7 12:30 PM PT \u2014 sellers won the hour, hard \u2014 upper wick 93.2%, closed at 6.8% of the hour's range. Buyers owned two hours, then the last hour erased them and closed on its low \u2014 the strongest rejection of the two indexes.",
-     "read": "The candle case is the strongest of the two indexes: Wednesday's final hour erased two buyer hours and closed on its low, and the Nasdaq futures lead the overnight selloff \u2014 premarket sits at $657.53, down -1.31%, the weaker instrument again. Flagged openly: a gap this size means the short chases an already-moved open, so the confirm line, not the gap, is what makes it a working short. Shorting means we make money if the price goes down. It's a good short in my opinion. CONFIRM: the first hour stays below $666.26 (Wednesday's close) and breaks $657.50 \u2014 follow-through is working. KILL: an hourly close above $669.61 (Wednesday's high) \u2014 the rejection has failed and the short is done. Out at Thursday's close either way."
+     "previous3": "Previous 3 (Thursday, December 3) — 10:30 AM PT — sellers won the hour, hard — upper wick 24.8%, closed at 7.0% of the hour's range · 11:30 AM PT — buyers won the hour — upper wick 31.4%, closed at 68.6% of the hour's range · 12:30 PM PT — buyers won the hour — upper wick 17.0%, closed at 83.0% of the hour's range. A hard dip in the first of the three, then buyers reclaimed it and closed the final hour at 83.0% of its range — dip-buying, not distribution, into the close.",
+     "read": "Thursday's late dip-buying happened inside a downtrend that has not repaired — this index still sits -1.87% below its 200-session average and -3.98% below its 50 — and the overnight tape is now fading that dip-buying with force: premarket sits at $661.52, down -1.58%, already surrendering all of Thursday's gain and breaking under Thursday's open at $663.53. Flagged openly: shorts on this name were trapped at yesterday's open on a smaller gap than this one — the confirm line, not the gap, is what makes this a working short. Shorting means we make money if the price goes down. It's a good short in my opinion. CONFIRM: the first hour stays below $672.16 (Thursday's close) and breaks the premarket area near $661.50 — the fade is following through. KILL: an hourly close above $675.47 (Thursday's high) — the dip-buyers have taken it back and the short is done. Out at Friday's close either way."
     }
    ]
   },
   {
    "kind": "dailyReads",
-   "plays": [
-    {
-     "action": "SHORT",
-     "close": "$340.36",
-     "closeLabel": "Closed Wednesday at",
-     "confirm": "The first hour stays below $340.36 (Wednesday's close) and loses $339.97 (the low of Wednesday's final hour).",
-     "kill": "An hourly close above $343.88 (Wednesday's high) \u2014 the fade has failed and the short is done.",
-     "exitRule": "Out at the close (1:00 PM PT) on Thursday, December 3, 2026.",
-     "name": "Broadcom Inc.",
-     "ticker": "AVGO",
-     "previous3": "Previous 3 (Wednesday, December 2) \u2014 10:30 AM PT \u2014 buyers won the hour \u2014 upper wick 20.4%, closed at 79.6% of the hour's range \u00b7 11:30 AM PT \u2014 sellers won the hour, narrowly \u2014 upper wick 54.9%, closed at 45.1% of the hour's range \u00b7 12:30 PM PT \u2014 sellers won the hour, hard \u2014 upper wick 90.4%, closed at 9.6% of the hour's range. Buyers, then a stall, then sellers took the final hour and closed it near its low.",
-     "read": "Broadcom built its Wednesday the way a top builds: buyers took the first of the final three hours to the top of the range, the push stalled in the second, and sellers took the final hour hard and closed it near its low \u2014 and the overnight tape agrees, with premarket down -1.63% and extending the fade. A stall that turns into a final-hour fade, ratified overnight, is a short's structure. Shorting means we make money if the price goes down. It's a good short in my opinion."
-    },
-    {
-     "action": "SHORT",
-     "close": "$291.63",
-     "closeLabel": "Closed Wednesday at",
-     "confirm": "The first hour stays below $291.63 (Wednesday's close) and loses $291.10 (the low of Wednesday's final hour).",
-     "kill": "An hourly close above $294.13 (the high of Wednesday's final three hours) \u2014 the sellers' control has broken and the short is done.",
-     "exitRule": "Out at the close (1:00 PM PT) on Thursday, December 3, 2026.",
-     "name": "Alphabet Inc.",
-     "ticker": "GOOGL",
-     "previous3": "Previous 3 (Wednesday, December 2) \u2014 10:30 AM PT \u2014 sellers won the hour \u2014 upper wick 85.5%, closed at 14.5% of the hour's range \u00b7 11:30 AM PT \u2014 sellers won the hour \u2014 upper wick 92.4%, closed at 7.6% of the hour's range \u00b7 12:30 PM PT \u2014 sellers won the hour \u2014 upper wick 34.7%, closed at 65.3% of the hour's range. Sellers won all three final-hour bodies; the last hour lifted off its low but still closed red on the hour.",
-     "read": "Alphabet's two-day stair-step grind ended Wednesday: it gapped down at the open, lost -2.78% on the day, and sellers won every one of the final three hours \u2014 two of them closing near their lows \u2014 and premarket extends the move, down -1.76%. Yesterday's buy on this name is graded a loss and stands as booked; today's candles are a seller-controlled day, and that is the day being called. Shorting means we make money if the price goes down. It's a good short in my opinion."
-    }
-   ],
-   "state": "plays",
+   "plays": [],
+   "state": "NONE",
    "title": "DAILY READS"
   },
   {
@@ -101,58 +76,58 @@
    "plays": [
     {
      "action": "BUY",
-     "close": "$122.79",
-     "closeLabel": "Closed Wednesday at",
-     "exitRule": "There's no price stop \u2014 you're out at the close on Day 10, Thursday, December 10, 2026 (today is Day 5 of 10).",
+     "close": "$124.28",
+     "closeLabel": "Closed Thursday at",
+     "exitRule": "There's no price stop — you're out at the close on Day 10, Thursday, December 10, 2026 (today is Day 6 of 10).",
      "name": "Apollo Global Management, Inc.",
      "ticker": "APO",
      "winLine": "Win rate in 4 YEAR MOVING AVERAGE (3-year test): 80.0% (16 of 20 trades won)",
-     "previous3": "Previous 3 (Wednesday, December 2) \u2014 10:30 AM PT \u2014 sellers won the hour \u2014 upper wick 55.2%, closed at 44.8% of the hour's range \u00b7 11:30 AM PT \u2014 buyers won the hour \u2014 upper wick 59.5%, closed at 40.5% of the hour's range \u00b7 12:30 PM PT \u2014 sellers won the hour \u2014 upper wick 80.5%, closed at 19.5% of the hour's range. Sellers held the last hour after a choppy middle \u2014 a soft finish to the day.",
-     "read": "Still riding \u2014 this buy got in at Friday, November 27's open and is on Day 5 of 10. This stock fell all the way down to its 4-year average price line on Wednesday, November 25, 2026 and held it \u2014 that line is the long-term price this stock has averaged over four years, and touches of it have usually marked a floor. It closed Wednesday at $122.79, down -0.60% on the day. Nothing about the hold changes today: no price stop, out at the close on Day 10."
+     "previous3": "Previous 3 (Thursday, December 3) — 10:30 AM PT — buyers won the hour — upper wick 17.9%, closed at 82.1% of the hour's range · 11:30 AM PT — buyers won the hour — upper wick 23.8%, closed at 76.3% of the hour's range · 12:30 PM PT — buyers won the hour — upper wick 29.1%, closed at 70.9% of the hour's range. Buyers won all three final hours and closed the day near its highs.",
+     "read": "Still riding — this buy got in at Friday, November 27's open and is on Day 6 of 10. This stock fell all the way down to its 4-year average price line on Wednesday, November 25, 2026 and held it — that line is the long-term price this stock has averaged over four years, and touches of it have usually marked a floor. It closed Thursday at $124.28, up +1.21% on the day. Nothing about the hold changes today: no price stop, out at the close on Day 10."
     },
     {
      "action": "BUY",
-     "close": "$352.11",
-     "closeLabel": "Closed Wednesday at",
-     "exitRule": "There's no price stop \u2014 you're out at the close on Day 10, Thursday, December 10, 2026 (today is Day 5 of 10).",
+     "close": "$356.01",
+     "closeLabel": "Closed Thursday at",
+     "exitRule": "There's no price stop — you're out at the close on Day 10, Thursday, December 10, 2026 (today is Day 6 of 10).",
      "name": "Eaton Corporation",
      "ticker": "ETN",
      "winLine": "Win rate in 4 YEAR MOVING AVERAGE (3-year test): 75.0% (6 of 8 trades won)",
-     "previous3": "Previous 3 (Wednesday, December 2) \u2014 10:30 AM PT \u2014 buyers won the hour \u2014 upper wick 41.2%, closed at 58.8% of the hour's range \u00b7 11:30 AM PT \u2014 buyers won the hour \u2014 upper wick 52.5%, closed at 47.5% of the hour's range \u00b7 12:30 PM PT \u2014 sellers won the hour \u2014 upper wick 96.1%, closed at 3.9% of the hour's range. Two buyer hours, then the final hour faded to its low \u2014 the market-wide rejection hour reached this name too.",
-     "read": "Still riding \u2014 this buy got in at Friday, November 27's open and is on Day 5 of 10. This stock fell all the way down to its 4-year average price line on Wednesday, November 25, 2026 and held it \u2014 that line is the long-term price this stock has averaged over four years, and touches of it have usually marked a floor. It closed Wednesday at $352.11, up +0.21% on the day, holding Tuesday's big gain. Nothing about the hold changes today: no price stop, out at the close on Day 10."
+     "previous3": "Previous 3 (Thursday, December 3) — 10:30 AM PT — sellers won the hour, hard — upper wick 16.4%, closed at 2.2% of the hour's range · 11:30 AM PT — sellers won the hour — upper wick 25.9%, closed at 53.3% of the hour's range · 12:30 PM PT — sellers won the hour — upper wick 15.9%, closed at 8.2% of the hour's range. Sellers won all three final hours even as the day closed green — a soft finish under a green close.",
+     "read": "Still riding — this buy got in at Friday, November 27's open and is on Day 6 of 10. This stock fell all the way down to its 4-year average price line on Wednesday, November 25, 2026 and held it — that line is the long-term price this stock has averaged over four years, and touches of it have usually marked a floor. It closed Thursday at $356.01, up +1.11% on the day. Nothing about the hold changes today: no price stop, out at the close on Day 10."
     },
     {
      "action": "BUY",
-     "close": "$420.49",
-     "closeLabel": "Closed Wednesday at",
-     "exitRule": "There's no price stop \u2014 you're out at the close on Day 10, Thursday, December 10, 2026 (today is Day 5 of 10).",
+     "close": "$419.00",
+     "closeLabel": "Closed Thursday at",
+     "exitRule": "There's no price stop — you're out at the close on Day 10, Thursday, December 10, 2026 (today is Day 6 of 10).",
      "name": "Intuitive Surgical, Inc.",
      "ticker": "ISRG",
      "winLine": "Win rate in 4 YEAR MOVING AVERAGE (3-year test): 69.2% (9 of 13 trades won)",
-     "previous3": "Previous 3 (Wednesday, December 2) \u2014 10:30 AM PT \u2014 buyers won the hour \u2014 upper wick 12.8%, closed at 87.2% of the hour's range \u00b7 11:30 AM PT \u2014 buyers won the hour \u2014 upper wick 12.3%, closed at 87.7% of the hour's range \u00b7 12:30 PM PT \u2014 sellers won the hour \u2014 upper wick 85.3%, closed at 14.7% of the hour's range. Two strong buyer hours, then the final hour gave the push back \u2014 the rejection hour again.",
-     "read": "Still riding \u2014 this buy got in at Friday, November 27's open and is on Day 5 of 10. This stock fell all the way down to its 4-year average price line on Wednesday, November 25, 2026 and held it \u2014 that line is the long-term price this stock has averaged over four years, and touches of it have usually marked a floor. It closed Wednesday at $420.49, up +0.96% on the day. Nothing about the hold changes today: no price stop, out at the close on Day 10."
+     "previous3": "Previous 3 (Thursday, December 3) — 10:30 AM PT — sellers won the hour — upper wick 25.5%, closed at 32.4% of the hour's range · 11:30 AM PT — buyers won the hour — upper wick 23.5%, closed at 76.5% of the hour's range · 12:30 PM PT — buyers won the hour — upper wick 2.8%, closed at 97.2% of the hour's range. A soft first hour, then buyers took the last two and closed the final hour on its high.",
+     "read": "Still riding — this buy got in at Friday, November 27's open and is on Day 6 of 10. This stock fell all the way down to its 4-year average price line on Wednesday, November 25, 2026 and held it — that line is the long-term price this stock has averaged over four years, and touches of it have usually marked a floor. It closed Thursday at $419.00, down -0.35% on the day. Nothing about the hold changes today: no price stop, out at the close on Day 10."
     },
     {
      "action": "BUY",
-     "close": "$64.65",
-     "closeLabel": "Closed Wednesday at",
-     "exitRule": "There's no price stop \u2014 you're out at the close on Day 10, Thursday, December 10, 2026 (today is Day 5 of 10).",
+     "close": "$64.91",
+     "closeLabel": "Closed Thursday at",
+     "exitRule": "There's no price stop — you're out at the close on Day 10, Thursday, December 10, 2026 (today is Day 6 of 10).",
      "name": "Centene Corporation",
      "ticker": "CNC",
      "winLine": "Win rate in 4 YEAR MOVING AVERAGE (3-year test): 62.5% (10 of 16 trades won)",
-     "previous3": "Previous 3 (Wednesday, December 2) \u2014 10:30 AM PT \u2014 buyers won the hour \u2014 upper wick 17.3%, closed at 82.7% of the hour's range \u00b7 11:30 AM PT \u2014 buyers won the hour \u2014 upper wick 48.5%, closed at 51.5% of the hour's range \u00b7 12:30 PM PT \u2014 sellers won the hour \u2014 upper wick 83.9%, closed at 16.1% of the hour's range. Buyers owned the first two hours; the final hour faded from the highs like the rest of the tape.",
-     "read": "Still riding \u2014 this buy got in at Friday, November 27's open and is on Day 5 of 10. This stock fell all the way down to its 4-year average price line on Wednesday, November 25, 2026 and held it \u2014 that line is the long-term price this stock has averaged over four years, and touches of it have usually marked a floor. It closed Wednesday at $64.65, up +1.28% on the day \u2014 the strongest close of the five holds. Nothing about the hold changes today: no price stop, out at the close on Day 10."
+     "previous3": "Previous 3 (Thursday, December 3) — 10:30 AM PT — sellers won the hour — upper wick 39.7%, closed at 42.9% of the hour's range · 11:30 AM PT — buyers won the hour — upper wick 50.0%, closed at 50.0% of the hour's range · 12:30 PM PT — buyers won the hour — upper wick 26.2%, closed at 73.8% of the hour's range. A choppy first two hours, then buyers closed the final hour strong.",
+     "read": "Still riding — this buy got in at Friday, November 27's open and is on Day 6 of 10. This stock fell all the way down to its 4-year average price line on Wednesday, November 25, 2026 and held it — that line is the long-term price this stock has averaged over four years, and touches of it have usually marked a floor. It closed Thursday at $64.91, up +0.40% on the day. Nothing about the hold changes today: no price stop, out at the close on Day 10."
     },
     {
      "action": "BUY",
-     "close": "$488.50",
-     "closeLabel": "Closed Wednesday at",
-     "exitRule": "There's no price stop \u2014 you're out at the close on Day 10, Friday, December 11, 2026 (today is Day 4 of 10).",
+     "close": "$485.50",
+     "closeLabel": "Closed Thursday at",
+     "exitRule": "There's no price stop — you're out at the close on Day 10, Friday, December 11, 2026 (today is Day 5 of 10).",
      "name": "Roper Technologies, Inc.",
      "ticker": "ROP",
      "winLine": "Win rate in 4 YEAR MOVING AVERAGE (3-year test): 100.0% (6 of 6 trades won)",
-     "previous3": "Previous 3 (Wednesday, December 2) \u2014 10:30 AM PT \u2014 sellers won the hour \u2014 upper wick 91.7%, closed at 8.3% of the hour's range \u00b7 11:30 AM PT \u2014 buyers won the hour \u2014 upper wick 13.1%, closed at 86.9% of the hour's range \u00b7 12:30 PM PT \u2014 sellers won the hour \u2014 upper wick 69.4%, closed at 30.6% of the hour's range. A choppy final three \u2014 a hard first hour down, a strong recovery hour, then a soft close.",
-     "read": "Still riding \u2014 this buy got in at Monday, November 30's open and is on Day 4 of 10. This stock fell all the way down to its 4-year average price line on Friday, November 27, 2026 and held it \u2014 that line is the long-term price this stock has averaged over four years, and touches of it have usually marked a floor. It closed Wednesday at $488.50, up +1.18% on the day. Nothing about the hold changes today: no price stop, out at the close on Day 10."
+     "previous3": "Previous 3 (Thursday, December 3) — 10:30 AM PT — buyers won the hour — upper wick 45.1%, closed at 54.9% of the hour's range · 11:30 AM PT — buyers won the hour — upper wick 20.8%, closed at 79.2% of the hour's range · 12:30 PM PT — buyers won the hour — upper wick 43.5%, closed at 56.5% of the hour's range. Buyers won all three final hours in a quiet, steady finish.",
+     "read": "Still riding — this buy got in at Monday, November 30's open and is on Day 5 of 10. This stock fell all the way down to its 4-year average price line on Friday, November 27, 2026 and held it — that line is the long-term price this stock has averaged over four years, and touches of it have usually marked a floor. It closed Thursday at $485.50, down -0.61% on the day. Nothing about the hold changes today: no price stop, out at the close on Day 10."
     }
    ]
   },
