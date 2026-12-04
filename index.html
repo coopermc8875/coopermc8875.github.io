@@ -1443,19 +1443,19 @@ var BOARD = {"sessionDate":"2026-12-04","dateLabel":"Friday, December 4, 2026","
      percentages off the prices then on the cards (set prices vs
      current prices), highest percentage first, and HELD for the
      week. The render follows this stored order exactly; it does
-     NOT re-sort when prices refresh during the week. Struck at the
-     December 1, 2026 monthly reset off the closes of Monday,
-     November 30, 2026 — every name stands at its set price, so all
-     inception percentages start at 0.00% and names stand within
+     NOT re-sort when prices refresh during the week. Struck Friday,
+     December 4, 2026 off that day's official closes against the
+     December 1, 2026 monthly-reset set prices — inception
+     percentages off the set prices, and names stand within
      each badge group in the standing order. A BUY always stands
      above a WATCH, even when the Watch's percentage is higher;
      percentages order the names within each group only — Buys
      first (best percentage first), then Watches (best percentage
      first); no rank numbers print. */
   var LTIM_WEEKLY_ORDER = {
-    s1: ["AAPL", "COST", "BRK-B", "MA", "ABBV", "V", "LLY", "WMT", "HD"],
-    s2: ["AAPL", "COST", "BRK-B", "MA", "ABBV", "V", "LLY", "XOM", "WMT"],
-    s3: ["AAPL", "COST", "WMT", "ABBV", "LLY", "V", "XOM", "MA"]
+    s1: ["COST", "LLY", "BRK-B", "MA", "V", "ABBV", "AAPL", "WMT", "HD"],
+    s2: ["COST", "LLY", "BRK-B", "MA", "V", "XOM", "ABBV", "AAPL", "WMT"],
+    s3: ["COST", "LLY", "XOM", "V", "ABBV", "AAPL", "WMT", "MA"]
   };
   function orderedLtimNames(shelf){
     var order = LTIM_WEEKLY_ORDER[shelf.id];
