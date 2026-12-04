@@ -585,8 +585,8 @@ var BOARD = {"sessionDate":"2026-12-04","dateLabel":"Friday, December 4, 2026","
   /* Crypto Top 5 stamp: a real-world instant — both time and date
      convert to the viewer's local rendering, date kept bold. */
   function cryptoStampHTML(){
-    var rawTime = "3:05 PM PT";
-    var rawDate = "Thursday, December 3, 2026";
+    var rawTime = "3:09 PM PT";
+    var rawDate = "Friday, December 4, 2026";
     var dp = parseLongDate(rawDate);
     var tm = rawTime.match(/(\d{1,2}):(\d{2})\s*(AM|PM)/);
     if(!dp || !tm) return 'Prices as of ' + esc(rawTime) + ' on <strong style="color:var(--text)">' + esc(rawDate) + '</strong>.';
@@ -2198,11 +2198,11 @@ var BOARD = {"sessionDate":"2026-12-04","dateLabel":"Friday, December 4, 2026","
      renders blank. Prices bold, normal room text, no stamp inside
      the individual boxes (the stamp lives on the Top 5 panel only). */
   function cryptoTop5ListHTML(){
-    return '<p style="line-height:1.65">BTC (Bitcoin) <strong>$53,506.05</strong></p>'
-      + '<p style="margin-top:.25rem;line-height:1.65">ETH (Ethereum) <strong>$1,627.96</strong></p>'
-      + '<p style="margin-top:.25rem;line-height:1.65">XRP (Ripple) <strong>$0.8587</strong></p>'
-      + '<p style="margin-top:.25rem;line-height:1.65">SOL (Solana) <strong>$69.37</strong></p>'
-      + '<p style="margin-top:.25rem;line-height:1.65">DOGE (Dogecoin) <strong>$0.0568</strong></p>';
+    return '<p style="line-height:1.65">BTC (Bitcoin) <strong>$41,818.24</strong></p>'
+      + '<p style="margin-top:.25rem;line-height:1.65">ETH (Ethereum) <strong>$1,329.10</strong></p>'
+      + '<p style="margin-top:.25rem;line-height:1.65">XRP (Ripple) <strong>$0.6500</strong></p>'
+      + '<p style="margin-top:.25rem;line-height:1.65">SOL (Solana) <strong>$52.34</strong></p>'
+      + '<p style="margin-top:.25rem;line-height:1.65">DOGE (Dogecoin) <strong>$0.0432</strong></p>';
   }
 
   /* ---------- Crypto Currency ---------- */
