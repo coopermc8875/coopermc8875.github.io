@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
@@ -29,9 +29,10 @@
     }
   }
   *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
-  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.5}
-  .wrap{margin:0 auto;width:100%;max-width:42rem;padding:0 1rem 4rem}
+  html{-webkit-text-size-adjust:100%;overflow-x:hidden}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.5;overflow-x:hidden}
+  img,svg,video{max-width:100%}
+  .wrap{margin:0 auto;width:100%;max-width:42rem;padding:0 1rem calc(4rem + env(safe-area-inset-bottom))}
   .serif{font-family:var(--serif)}
   .mono{font-family:var(--mono)}
   .kicker{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.18em;color:var(--accent);margin:0}
@@ -148,8 +149,8 @@
   .traj-chip .t-name{margin-top:.375rem;font-size:13px;line-height:1.45;color:rgba(255,255,255,.82)}
   .traj-banner{background:var(--safe);border:2px solid var(--gold);border-radius:var(--radius);padding:1.25rem;color:#fff}
   .traj-banner .b-label{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.16em;color:var(--gold);margin:0}
-  .traj-banner .b-horizon{font-family:var(--serif);font-size:44px;font-weight:700;line-height:1.05;margin-top:.5rem;letter-spacing:.01em}
-  @media(max-width:480px){.traj-banner .b-horizon{font-size:38px}}
+  .traj-banner .b-horizon{font-family:var(--serif);font-size:clamp(26px,9vw,44px);font-weight:700;line-height:1.05;margin-top:.5rem;letter-spacing:.01em}
+  @media(max-width:480px){.traj-banner .b-horizon{font-size:30px}}
   .traj-banner .b-title{font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.25;margin-top:.375rem;color:#fff}
   .traj-banner .b-sub{margin-top:.375rem;font-size:14px;line-height:1.55;color:rgba(255,255,255,.82)}
   .horizon-pills{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-top:1rem}
@@ -264,12 +265,19 @@
           <p style="margin-top:.5rem;line-height:1.65" class="dim">The biggest companies in the world that are not on the stock market yet — what each one does, what it was last valued at and when, and how investing before an IPO actually works.</p>
           <button type="button" class="btn btn-enter" style="margin-top:1rem" aria-label="Enter Private Companies" data-enter="private">Enter</button>
         </article>
+        <!-- CRYPTO ROOM HIDDEN (Maurice's ruling, Mon Dec 7, 2026): the
+             whole Crypto Currency room is off the Door until a crypto
+             play actually posts. The card below is commented out, not
+             deleted: restore the room by removing this comment wrapper
+             and the matching one on the Crypto tab. The room's code and
+             data stay in the file below, intact and unreachable.
         <article class="card mode-card crypto-card">
           <p class="kicker">In build · every play coming soon</p>
           <h2 style="margin-top:.5rem;font-size:24px">Crypto Currency</h2>
           <p style="margin-top:.5rem;line-height:1.65" class="dim">One room for crypto — the day tells and the long-term lists together, long and short. The room is built and open; every play in it stands as COMING SOON until it earns its place.</p>
           <button type="button" class="btn btn-enter" style="margin-top:1rem" aria-label="Enter Crypto Currency" data-enter="crypto">Enter</button>
         </article>
+        -->
       </div>
       <p style="margin-top:.75rem;text-align:center;font-size:14px" class="faint">TradingPlaces Las Vegas · Safe Guards</p>
     </section>
@@ -299,7 +307,9 @@
         <button type="button" data-tab="front" aria-pressed="true">Front</button>
         <button type="button" data-tab="ltim" aria-pressed="false">Long Term</button>
         <button type="button" data-tab="private" aria-pressed="false">Private Companies</button>
+        <!-- Crypto tab hidden with the room (Maurice's ruling, Mon Dec 7, 2026): restore with the room.
         <button type="button" data-tab="crypto" aria-pressed="false">Crypto</button>
+        -->
         <button type="button" data-tab="record" aria-pressed="false">Back Pages</button>
         <button type="button" data-tab="social" aria-pressed="false">Social</button>
       </div>
@@ -324,7 +334,7 @@ var LETTER_PARAS = [
 ];
 var DISCLAIMER_PARAS = [
   "Trading and investing involve substantial risk of loss. You can lose some or all of the money you put in, and no one — including us — can promise you a profit.",
-  "Everything in Day Trading Mode, Long Term Investing Mode, Private Companies Marketplace and Crypto Currency is published for education and information. It shows you a method and its graded record; it is not personal financial advice, and it is not a recommendation fitted to your situation. What you do with your own money is your decision, made with your own judgment.",
+  "Everything in Day Trading Mode, Long Term Investing Mode and Private Companies Marketplace is published for education and information. It shows you a method and its graded record; it is not personal financial advice, and it is not a recommendation fitted to your situation. What you do with your own money is your decision, made with your own judgment.",
   "PRIVATE COMPANIES",
   "The PRIVATE COMPANIES room is research and education about private companies — companies whose shares do not trade on a public stock exchange. Nothing in that room is an offer to sell or a request to buy any security. Money (Ai) does not sell, broker, or arrange private securities, and it does not take part in any transaction in them.",
   "Valuations shown for private companies are estimates based on the most recent information available when they were published. They can be out of date, they can differ between sources, and they are not live market prices. Private shares do not trade on an exchange and have no daily price, and a valuation is not a price at which you could buy or sell.",
