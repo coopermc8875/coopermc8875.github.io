@@ -1020,6 +1020,24 @@ var BOARD = {"sessionDate":"2026-12-16","dateLabel":"Wednesday, December 16, 202
     plays.forEach(function(p){ h += compactPlayHTML(p); });
     return h + '</ul>';
   }
+  var boardSeq = 0;
+  function challengeBoardDoorHTML(plays){
+    boardSeq += 1;
+    var id = "challenge-board-" + boardSeq;
+    var h = '<div><button type="button" class="info-btn" data-view-plays-btn aria-expanded="false" aria-controls="' + id + '" aria-label="View the $40K to $100K Challenge board">$40K \u2192 $100K CHALLENGE - view the board</button></div>';
+    h += '<div class="info-text hidden" id="' + id + '">';
+    plays.forEach(function(p){
+      h += '<div style="margin-top:.75rem">'
+        + '<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:.125rem .5rem"><span style="font-weight:700">(' + esc(p.ticker) + ')</span>' + playNameHTML(p) + '</div>'
+        + ((p.closeLabel || p.close) ? '<p style="margin-top:.375rem"><span style="font-size:12px;font-weight:700" class="faint">' + escBoard(p.closeLabel || "") + '</span> <span class="mono" style="font-size:16px;font-weight:700">' + esc(p.close || "") + '</span></p>' : "")
+        + (p.read ? '<p style="margin-top:.5rem;line-height:1.65">' + readHTML(p) + '</p>' : "")
+        + (p.exitRule ? '<p style="margin-top:.5rem;line-height:1.65">' + escBoard(p.exitRule) + '</p>' : "")
+        + '</div>';
+    });
+    h += closeBtnHTML(id);
+    h += '</div>';
+    return h;
+  }
   var longSeq = 0;
   function longPanelHTML(longPlays){
     longSeq += 1;
@@ -1147,11 +1165,23 @@ var BOARD = {"sessionDate":"2026-12-16","dateLabel":"Wednesday, December 16, 202
     if(s.intro) h += '<p style="margin-top:.375rem;line-height:1.65" class="dim">'+escBoard(s.intro)+'</p>';
     if(s.kind==="special"){
       if(s.plays && s.plays.length){
-        s.plays.forEach(function(p){
-          var price = p.price != null ? String(p.price) : (p.close != null ? String(p.close).split(" ")[0] : "");
-          if(price && price.charAt(0)!=="$") price = "$"+price;
-          h += '<p style="margin-top:.5rem;line-height:1.65"><strong>('+esc(p.ticker)+')</strong> <strong>'+esc(p.name)+'</strong>'+(p.category ? ' '+esc(p.category) : '')+(p.action ? ' — '+esc(p.action) : '')+' <strong>('+esc(price)+')</strong>'+(p.suffix ? esc(p.suffix) : '')+(p.suffixBold ? '<strong>'+esc(p.suffixBold)+'</strong>' : '')+(p.suffixAfter ? esc(p.suffixAfter) : '')+'</p>';
-        });
+        var hasBoard = s.plays.some(function(p){ return p.action==="BOARD"; });
+        if(hasBoard){
+          /* $40K -> $100K CHALLENGE board (Maurice's ruling #5, Dec 15,
+             2026): when the section carries BOARD entries, the whole
+             board renders behind ONE standard slim door pill — the
+             DG-form .info-btn / data-view-plays-btn tap — opening to a
+             hidden panel with both sides' full board and a CLOSE tap.
+             No open text lines, no per-entry pills. A special section
+             with no BOARD entries keeps the one-line form below. */
+          h += challengeBoardDoorHTML(s.plays);
+        } else {
+          s.plays.forEach(function(p){
+            var price = p.price != null ? String(p.price) : (p.close != null ? String(p.close).split(" ")[0] : "");
+            if(price && price.charAt(0)!=="$") price = "$"+price;
+            h += '<p style="margin-top:.5rem;line-height:1.65"><strong>('+esc(p.ticker)+')</strong> <strong>'+esc(p.name)+'</strong>'+(p.category ? ' '+esc(p.category) : '')+(p.action ? ' — '+esc(p.action) : '')+' <strong>('+esc(price)+')</strong>'+(p.suffix ? esc(p.suffix) : '')+(p.suffixBold ? '<strong>'+esc(p.suffixBold)+'</strong>' : '')+(p.suffixAfter ? esc(p.suffixAfter) : '')+'</p>';
+          });
+        }
       } else {
         h += '<p style="margin-top:.375rem;line-height:1.65">NONE</p>';
       }
