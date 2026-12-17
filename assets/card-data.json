@@ -262,10 +262,10 @@
      "action": "BOARD",
      "close": "$39,140.06",
      "closeLabel": "Net Liq at the Wednesday, December 16, 2026 lock (close-governed):",
-     "exitRule": "The board locks at 8:00 PM PT each day and updates on the next morning card. Tonight's lock (Thursday, December 17, 2026, 8:00 PM PT) sets tomorrow's figure.",
+     "exitRule": "ARM is marked at Wednesday's $170.73 official close, not the $173.70 overnight mark.",
      "name": "Maurice — $40K → $100K Challenge (Schwab account ending 3688)",
      "ticker": "MAURICE",
-     "read": "The race is on: $40,000 funded start, $100,000 is the milestone, no new money in while it runs. At Wednesday's lock the account stood at $39,140.06 — −$859.94 (−2.15%) against the start, scored negative below $40,000 and positive above it. Distance to $100K: $39,140.06 → $60,859.94 to go. His four plays print as their own lines below, each with its full standing off his fills and Wednesday's official closes. Wednesday's screenshot mark on ARM ($173.70) was an overnight mark; the board is close-governed at ARM's $170.73 official close, per his ruling, and the difference is flagged here. No Schwab P/L line prints on this board — standings are Money's math off the fills."
+     "read": "Wednesday, December 16, 2026 lock: $39,140.06 — −$859.94 (−2.15%) vs the $40,000 start. $60,859.94 to go. Next lock tonight, Thursday, December 17, 2026, 8:00 PM PT."
     },
     {
      "action": "LONG (CLOSED)",
@@ -303,10 +303,9 @@
      "action": "BOARD",
      "close": "$39,935.93",
      "closeLabel": "Model book at the Wednesday, December 16, 2026 lock:",
-     "exitRule": "Money's model moves post by the 8:00 PM PT lock and fill at the next session's official open. No new model play is posted at Wednesday's lock; the next move posts by a future lock.",
      "name": "Money (Ai) — model book (model money, not real money)",
      "ticker": "MONEY",
-     "read": "Money races on a flat $40,000.00 model book, labeled model money. The book is all cash at $39,935.93 — −$64.07 (−0.16%) against the $40,000 start. Distance to $100K: $39,935.93 → $60,064.07 to go. Play #1 (QQQ LONG) is closed — its line prints below with its final standing. Red start, posted red."
+     "read": "Model book: $39,935.93 cash — −$64.07 (−0.16%) vs the $40,000 start. $60,064.07 to go."
     },
     {
      "action": "LONG (CLOSED)",
