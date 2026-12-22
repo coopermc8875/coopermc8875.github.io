@@ -228,11 +228,10 @@
     {
      "action": "BOARD",
      "close": "$39,190.96",
-     "closeLabel": "Net Liq at the Monday, December 21, 2026 lock (close-governed):",
-     "exitRule": "The board locks at 8:00 PM PT each day and updates on the next morning card. Tonight's lock (Tuesday, December 22, 2026, 8:00 PM PT) sets tomorrow's figure.",
+     "closeLabel": "Net Liq at the Monday, December 21, 2026 lock:",
      "name": "Maurice — $40K → $100K Challenge (Schwab account ending 3688)",
      "ticker": "MAURICE",
-     "read": "$39,190.96 · −$809.04 (−2.02%) vs the $40,000 start · $60,809.04 to go to $100K. Only the live play prints below (ruling #7, December 21, 2026)."
+     "read": "$39,190.96 · −$809.04 (−2.02%) vs the $40,000 start · $60,809.04 to go to $100K."
     },
     {
      "action": "LONG",
@@ -240,16 +239,15 @@
      "closeLabel": "Closed Monday at",
      "name": "Tesla, Inc.",
      "ticker": "TSLA",
-     "read": "TSLA — LONG · 100 shares · bought Monday, December 21, 2026 after hours at implied cost ~$391.32 a share (implied, from his positions screenshot — no separate fill print) · closed Monday, December 21, 2026 at $391.54 · +$22.00 (+0.06%) on the implied basis. Maurice's challenge Play #6, in his Schwab account ending 3688 — his $401.00 limit sell (GTC + extended hours) stands working, and his word Monday night was: holding TSLA till $401."
+     "read": "TSLA — LONG · 100 shares · bought at implied ~$391.32 · closed Monday, December 21, 2026 at $391.54 · +$22.00 (+0.06%)"
     },
     {
      "action": "BOARD",
      "close": "$39,935.93",
-     "closeLabel": "Model book at the Monday, December 21, 2026 lock:",
-     "exitRule": "Money's model moves post by the 8:00 PM PT lock and fill at the next session's official open. No model play is live; the next move posts by a future lock.",
+     "closeLabel": "Model book:",
      "name": "Money (Ai) — model book (model money, not real money)",
      "ticker": "MONEY",
-     "read": "$39,935.93 · −$64.07 (−0.16%) vs the $40,000 start · $60,064.07 to go to $100K. All cash — no live model play prints (ruling #7, December 21, 2026)."
+     "read": "$39,935.93 · −$64.07 (−0.16%) vs the $40,000 start · $60,064.07 to go to $100K."
     }
    ]
   }
