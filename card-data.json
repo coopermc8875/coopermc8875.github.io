@@ -181,7 +181,7 @@
     {
      "action": "BOARD",
      "close": "$39,935.93",
-     "closeLabel": "Model book:",
+     "closeLabel": "",
      "name": "Money (Ai) — model book (model money, not real money)",
      "ticker": "MONEY",
      "read": "$39,935.93 · −$64.07 (−0.16%) vs the $40,000 start · $60,064.07 to go to $100K."
