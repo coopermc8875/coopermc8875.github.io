@@ -183,6 +183,10 @@
   #tab-private .card{border:2px solid var(--safe-line)}
   .info-btn[data-pc-open]{border:2px solid var(--safe-line)}
   .info-btn[data-pc-close]{border:2px solid var(--safe-line)}
+  /* Standing rule (Maurice, Dec 22, 2026): on the Private Companies screens every pill in the
+     .info-btn family carries CLOSE's exact outline (2px solid var(--safe-line)), so any pill
+     sitting beside or stacked with a CLOSE always matches it. */
+  #tab-private .info-btn{border:2px solid var(--safe-line)}
   .traj-chip[data-traj]{border-color:var(--safe-line)}
   /* DTM play-card taps get the same bold Door outline as the cards —
      the trailing stop tap and the 3 HOUR CANDLE READS tap only. The
