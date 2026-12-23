@@ -187,6 +187,9 @@
      .info-btn family carries CLOSE's exact outline (2px solid var(--safe-line)), so any pill
      sitting beside or stacked with a CLOSE always matches it. */
   #tab-private .info-btn{border:2px solid var(--safe-line)}
+  /* Maurice's ruling (Dec 22, 2026): every "Close the door" button in the app carries the same
+     thick dark-green outline as CLOSE (2px solid var(--safe-line)), replacing the thin ghost border. */
+  #btn-close,.btn-ghost[data-pc-door-close]{border:2px solid var(--safe-line)}
   .traj-chip[data-traj]{border-color:var(--safe-line)}
   /* DTM play-card taps get the same bold Door outline as the cards —
      the trailing stop tap and the 3 HOUR CANDLE READS tap only. The
