@@ -1,32 +1,20 @@
 {
- "sessionDate": "2026-12-23",
- "dateLabel": "Wednesday, December 23, 2026",
- "gradedLine": "WEDNESDAY, DECEMBER 23, 2026",
+ "sessionDate": "2026-12-22",
+ "dateLabel": "Tuesday, December 22, 2026",
+ "gradedLine": "TUESDAY, DECEMBER 22, 2026",
  "priceStamp": {
-  "closeDateLabel": "Tuesday, December 22, 2026",
+  "closeDateLabel": "Monday, December 21, 2026",
   "closeTime": "1:00 PM PT",
-  "checkedAtTime": "5:31 AM PT",
-  "checkedAtDateLabel": "Wednesday, December 23, 2026"
+  "checkedAtTime": "5:30 AM PT",
+  "checkedAtDateLabel": "Tuesday, December 22, 2026"
  },
  "sections": [
   {
    "kind": "pounce",
-   "state": "plays",
+   "note": "No Pounce play on today's card — no fresh list-only fire stands on the record at build time (the fleet board confirms none off Monday's close; the record of record shows 1 fire since October 29, 2026, graded LOST on its filed terms), and ARM remains Maurice's personal lean only, never a customer print.",
+   "state": "NONE",
    "title": "The Pounce Trade",
-   "note": "One fresh Day-1 print: LLY — the Pounce Watch ACT fired Tuesday, December 22 (the fleet board's stale list record, last updated December 7, shows no fire; the fresher governing record governs and the disagreement is named in the delivery note). Pounce plays do not ride — this play is out at today's close.",
-   "plays": [
-    {
-     "action": "BUY",
-     "close": "$1,321.72",
-     "closeLabel": "Closed Tuesday at",
-     "exitRule": "Out at the close (1:00 PM PT) on Wednesday, December 23, 2026.",
-     "name": "Eli Lilly and Company",
-     "ticker": "LLY",
-     "previous3": "Previous 3 (Tuesday, December 22, 2026) — 10:30 AM PT — sellers won the hour — open $1,326.48, high $1,329.37, low $1,321.64, close $1,322.20; close position 7.4%; upper wick 92.6% · volume 145K · 11:30 AM PT — sellers won the hour — open $1,322.11, high $1,322.27, low $1,318.27, close $1,322.08; close position 95.2%; upper wick 4.8% · volume 162K · 12:30 PM PT — sellers won the hour — open $1,322.10, high $1,323.87, low $1,320.47, close $1,321.45 (hourly bar; official close $1,321.72); close position 28.7%; upper wick 71.3% · volume 226K",
-     "read": "This stock waited at its line and then acted: the line at $1,285.35 held on Monday, Tuesday made a higher low at $1,312.35, and Tuesday's close at $1,321.72 finished above the $1,319.55 staging high — the turn this section watches for. Buying means we make money if the price goes up. Flagged plainly: a close back under $1,319.55 undoes the turn and a close under $1,312.35 breaks it, and today's PCE print lands before the open — this play stands on LLY's own staging tape, and it is out at today's close either way.",
-     "winLine": "Win rate in The Pounce Trade: 0.0% (0 of 1 trades won)"
-    }
-   ]
+   "plays": []
   },
   {
    "kind": "spyqqq",
@@ -35,39 +23,39 @@
    "plays": [
     {
      "action": "BUY",
-     "close": "$728.70",
-     "closeLabel": "Closed Tuesday at",
-     "exitRule": "Out at the close (1:00 PM PT) on Wednesday, December 23, 2026.",
+     "close": "$731.48",
+     "closeLabel": "Closed Monday at",
+     "exitRule": "Out at the close (1:00 PM PT) on Tuesday, December 22, 2026.",
      "name": "SPDR S&P 500 ETF Trust",
      "ticker": "SPY",
-     "previous3": "Previous 3 (Tuesday, December 22, 2026) — 10:30 AM PT — sellers won the hour — open $727.17, high $728.62, low $727.00, close $727.17; close position 10.5%; upper wick 89.5% · volume 5.1M · 11:30 AM PT — buyers won the hour — open $727.18, high $727.81, low $726.83, close $727.58; close position 76.5%; upper wick 23.5% · volume 4.0M · 12:30 PM PT — buyers won the hour — open $727.60, high $729.06, low $727.53, close $728.68 (hourly bar; official close $728.70); close position 75.2%; upper wick 24.8% · volume 6.9M.",
-     "read": "Tuesday's final three hours ran seller-rejection, then buyer, then buyer — the last the heaviest (6.9M) and closing at 75.2% of its range, completing an all-afternoon buy-back of the $724.55 low to a close at the day's high area, on a day when nine of eleven sectors finished higher and only chips were hit. Overnight, ES dipped and was bought back to its high, and premarket cash was +0.15%. The four-day streak ended, but the afternoon tape says the dip was bought, not distributed. Flagged openly: still −1.05% below its 200-session average ($736.43), and the PCE print can reprice this before the open — a counter-trend dip-buy inside a defensive regime, not a trend claim. Risk pairing on the Read: Risk Off (DEFENSIVE) — BUY. It's a good buy in my opinion. CONFIRM: the first hour holds above $728.70 (Tuesday's close) — the buy-back is continuing and the long is working. KILL: an hourly close below $724.55 (Tuesday's low) — the defended low has failed and the long is done. Out at today's close either way."
+     "previous3": "Previous 3 (Monday, December 21, 2026) — 10:30 AM PT — buyers won the hour — open $730.17, high $730.88, low $729.95, close $730.30; close position 37.6%; upper wick 62.4% · volume 2.4M · 11:30 AM PT — buyers won the hour — open $730.28, high $731.60, low $730.18, close $731.08; close position 63.4%; upper wick 36.6% · volume 4.5M · 12:30 PM PT — buyers won the hour — open $731.09, high $732.05, low $730.78, close $731.54 (hourly bar; official close $731.48); close position 59.8%; upper wick 40.2% · volume 6.8M.",
+     "read": "All three of Monday's final hours were buyer hours, the last the heaviest (6.8M) and closing at 59.8% of its range, capping a fourth straight up day. The overnight fade is the mild one — premarket $728.98 (−0.34%) still sits above Friday's close ($727.39), and the chip bill's damage is concentrated in tech, not in this index's breadth (Dow futures were green overnight). Flagged openly: still −0.64% below its 200-session average ($736.18) and up four straight — a counter-trend dip-buy inside a defensive regime, not a trend claim. Risk pairing on the Read: Risk Off (DEFENSIVE) — BUY. It's a good buy in my opinion. CONFIRM: the first hour holds above $727.39 (Friday's close) — the dip is being bought and the long is working. KILL: an hourly close below $727.39 — the four-day run has failed and the long is done. Out at today's close either way."
     },
     {
-     "action": "BUY",
-     "close": "$669.19",
-     "closeLabel": "Closed Tuesday at",
-     "exitRule": "Out at the close (1:00 PM PT) on Wednesday, December 23, 2026.",
+     "action": "SHORT",
+     "close": "$677.99",
+     "closeLabel": "Closed Monday at",
+     "exitRule": "Out at the close (1:00 PM PT) on Tuesday, December 22, 2026.",
      "name": "Invesco QQQ Trust",
      "ticker": "QQQ",
-     "previous3": "Previous 3 (Tuesday, December 22, 2026) — 10:30 AM PT — buyers won the hour — open $666.79, high $668.68, low $666.51, close $667.49; close position 45.2%; upper wick 54.8% · volume 3.3M · 11:30 AM PT — buyers won the hour — open $667.49, high $668.50, low $666.27, close $667.52; close position 56.1%; upper wick 43.9% · volume 7.0M · 12:30 PM PT — buyers won the hour — open $667.53, high $669.74, low $667.45, close $669.17 (hourly bar; official close $669.19); close position 75.1%; upper wick 24.9% · volume 3.5M.",
-     "read": "Buyers won all three of Tuesday's final hours — narrowly, narrowly, then cleanly at 75.1% in the last hour — carrying this index from the $663.36 midday low back to within a dollar of its open despite a −4.7% day in the semiconductor ETFs; that is the dip being bought in the exact names that were hit. Overnight NQ recovered from 27,585.00 to 27,822.00 and premarket cash was flat ($669.30), not extending the slide. Yesterday's short won and is closed; today's tape is a different tape. Flagged openly: this index just lost its 50-session average ($675.13), sits −2.71% below its 200, the export-controls bill still sits unsigned with the President, and the PCE print lands pre-open — this longs into a live headline with a wide kill, sized by that kill. Maurice's SOXL position does not bend this read either way. Risk pairing on the Read: Risk Off (DEFENSIVE) — BUY. It's a good buy in my opinion. CONFIRM: the first hour holds above $669.19 (Tuesday's close) and pushes through $670.27 (Tuesday's high) — the recovery is continuing and the long is working. KILL: an hourly close below $663.36 (Tuesday's low) — the bought dip has failed and the long is done. Out at today's close either way."
+     "previous3": "Previous 3 (Monday, December 21, 2026) — 10:30 AM PT — buyers won the hour — open $675.77, high $676.59, low $675.45, close $676.13; close position 59.6%; upper wick 40.4% · volume 3.4M · 11:30 AM PT — buyers won the hour — open $676.10, high $677.57, low $675.52, close $676.77; close position 61.0%; upper wick 39.0% · volume 4.9M · 12:30 PM PT — buyers won the hour — open $676.76, high $678.59, low $675.65, close $678.00 (hourly bar; official close $677.99); close position 79.9%; upper wick 20.1% · volume 5.2M.",
+     "read": "Monday's final hours were buyers, honestly stated — but the overnight hand-off has overruled them with a named, QQQ-specific catalyst: the export-controls bill (S.6088, passed by the House Monday 331–0 and sent to the President) is hitting the exact semiconductor names this index is concentrated in, premarket cash is $669.71 (−1.22%), already through Monday's low ($672.93), and Nasdaq-100 futures sit near their overnight low. This index also just lost relative ground and holds its 50-session average ($676.67) by only +0.20% — a gap through it at the open breaks the one line Monday's buyers were defending. Flagged openly: this shorts into Monday's buyer final hours — the bet is that a −1.22% catalyst gap through the low outweighs a stall-and-grind afternoon. Maurice's SOXL position does not bend this read either way. It's a good short in my opinion. CONFIRM: the first hour fails to reclaim $672.93 (Monday's low) — the break is holding and the short is working. KILL: an hourly close above $677.99 (Monday's close) — the gap was bought back in full and the short is done. Out at today's close either way."
     }
    ]
   },
   {
    "kind": "dailyReads",
-   "note": "One clean play prints under THE CLEAN RULE (v5.350) off Tuesday's final three hours: HOOD, the bench's cleanest progression — three straight buyer hours, rising closes, rising volume, and not a semiconductor name. The OPEN BOARD was read (defensive shelf: HD, PG, JNJ, KO, MCD, PFE, CVX) and produced nothing cleaner. The full read-and-not-called list rides the delivery note. Exit form is THE KILL IS THE EXIT (v5.362).",
+   "note": "One clean play prints under THE CLEAN RULE (v5.350) off Monday's final three hours: NET, the bench's cleanest progression. The full read-and-not-called list rides the delivery note — including the semiconductor names (NVDA, AMD, MRVL, AVGO, MU, ARM), whose Monday final hours were mixed-to-buyer but whose overnight tape is ruled by the export-controls gap, making any long off Monday's candles CONFLICTED under THE CLEAN RULE, and ARM (read, never printed: Maurice's personal-lean name).",
    "plays": [
     {
      "action": "BUY",
-     "close": "$75.31",
-     "closeLabel": "Closed Tuesday at",
-     "exitRule": "Your Exit: you're out at $74.59 if an hourly close crosses it — or at the close (1:00 PM PT) on Wednesday, December 23, 2026 if it never does.",
-     "name": "Robinhood Markets, Inc.",
-     "ticker": "HOOD",
-     "previous3": "Previous 3 (Tuesday, December 22, 2026) — 10:30 AM PT — buyers won the hour — open $74.04, high $74.75, low $73.87, close $74.58; close position 80.7%; upper wick 19.3% · volume 1.1M · 11:30 AM PT — buyers won the hour — open $74.57, high $74.84, low $74.11, close $74.81; close position 95.9%; upper wick 4.1% · volume 1.3M · 12:30 PM PT — buyers won the hour — open $74.81, high $75.36, low $74.59, close $75.31; close position 92.9%; upper wick 7.1% · volume 2.1M",
-     "read": "The cleanest buyer progression on the bench: three straight buyer hours closing at 80.7%, 95.9% and 92.9% of range, closes rising every hour ($74.58, $74.81, $75.31), volume rising every hour — and this name is not a semiconductor, so the export-controls hit on the chip names is not its tape. Nothing in the final hours pushes back. It's a good buy in my opinion. CONFIRM: the first hour holds above $75.31 (Tuesday's close) — the drive is continuing and the long is working. KILL: an hourly close below $74.59 (Tuesday's final-hour low) — the buyer progression has failed and the long is done."
+     "close": "$398.00",
+     "closeLabel": "Closed Monday at",
+     "exitRule": "Out at the close (1:00 PM PT) on Tuesday, December 22, 2026.",
+     "name": "Cloudflare, Inc.",
+     "ticker": "NET",
+     "previous3": "Previous 3 (Monday, December 21, 2026) — 10:30 AM PT — buyers won the hour — open $390.94, high $392.91, low $390.86, close $392.86; close position 97.3%; upper wick 2.7% · volume 279K · 11:30 AM PT — buyers won the hour — open $392.79, high $397.43, low $391.67, close $396.82; close position 89.4%; upper wick 10.6% · volume 491K · 12:30 PM PT — buyers won the hour — open $396.88, high $397.75, low $393.52, close $397.69 (hourly bar; official close $398.00); close position 98.6%; upper wick 1.4% · volume 637K",
+     "read": "The cleanest buyer progression on the bench: three straight buyer hours closing at 97.3%, 89.5% and 98.6% of range, closes rising every hour ($392.86, $396.82, $397.69), volume rising every hour, on a +6.07% day — and this name is not a semiconductor, so the overnight export-controls hit on the chip names is not its tape. Nothing in the final hours pushes back. It's a good buy in my opinion. CONFIRM: the first hour holds above $397.75 (Monday's final-hour high) — the drive is continuing. KILL: an hourly close below $393.52 (Monday's final-hour low) — the buyer progression has failed and the long is done. Out at today's close either way."
     }
    ],
    "state": "plays",
@@ -75,21 +63,21 @@
   },
   {
    "kind": "plays",
-   "note": "No fresh print and no rider: no kept name above its 200-day average printed RSI(2) below 10 off Tuesday's close (lowest above-average print AMD 24.3, per the fleet board); the book is flat. Short-side prints are logged as skipped — list shorts are cut.",
+   "note": "No fresh print and no rider: the December 22 tape read confirms no kept name above its 200-day average printed RSI(2) below 10 off Monday's close (lowest above-average print MU 40.5); the book is flat. Short-side prints are logged as skipped — list shorts are cut.",
    "state": "NONE",
    "title": "The Connors Trade",
    "plays": []
   },
   {
    "kind": "fallingKnife",
-   "note": "Paused — Money took this trade off the card while the market is falling hard. It comes back when the tape settles. Named desk-side state only: LEN reaches Day 10 of 10 today (close exit due at today's close), LUV Day 6, the December 17 entries Day 5, the December 18 entries Day 4, PPL, CVS and HON Day 3, and 6 DEFENSE prints (PNC, EFX, GL, NVR, XOM, AMCR) enter at today's open — none prints while the pause stands, and all started desk-side in any case.",
+   "note": "Paused — Money took this trade off the card while the market is falling hard. It comes back when the tape settles. Named desk-side riders only: LEN Day 9 of 10, LUV Day 5 of 10, six December 17 entries Day 4, and Q, CARR, OXY and IVZ Day 3 — none prints while the pause stands, and all started desk-side in any case.",
    "plays": [],
    "state": "NONE",
    "title": "Falling Knife Trade"
   },
   {
    "kind": "washout",
-   "note": "No fresh print and no riders: the live Washout book, read directly this morning, stands — Open plays: none; Pending entries: none — and its Tuesday evening run confirms no signal (nearest LABU −4.76%, above the −5.00% bar). The fleet board's fresh whole-market check agrees: 19 names closed down 5% or more Tuesday, none in the 43-name gated universe, and for this tell the universe is the gate. Section prints nothing.",
+   "note": "No fresh print and no riders: the live Washout book, read directly this morning, stands — Open plays: none; Pending entries: none. The fleet board's own fresh whole-market check agrees — only ALAB (−6.70%), HAS (−6.50%) and NBIS (−6.40%) closed down 5% or more Monday, none in the 43-name gated universe, and for this tell the universe is the gate. LABU closed −0.87% — not the signal. Section prints nothing.",
    "state": "NONE",
    "title": "THE WASHOUT TRADE",
    "plays": []
@@ -98,35 +86,46 @@
    "kind": "giveItBack",
    "title": "The Snap-Back Trade",
    "state": "plays",
-   "note": "No fresh print: no non-riding name closed under IBS 0.10 off Tuesday (closest AAPL 0.168). Two riders print and ride, neither with an exit armed: META (0.646) and MRNA (0.445), both under the 0.90 exit bar. AMZN's ride exits at today's open (Tuesday IBS 0.946) and does not print today. WITHHELD, named: MSFT and PLTR desk riders never printed on their entry days and finish desk-side under the Day-1 Rule; TSLA (a Lane E withhold name) filled desk-side Tuesday and its exit is likewise armed for today's open. The fleet board labels MRNA desk-side under Lane E; MRNA printed on its entry day and has ridden continuously, so it keeps its seat — the disagreement is named in the delivery note.",
+   "note": "One fresh print, withheld by rule: TSLA closed Monday pinned to the bottom of its range (IBS 0.015) — a fresh BUY at today's open on the fleet board — but TSLA is a Lane E withhold name and never prints customer-side (Maurice's ruling), so it is named here as a withhold, desk-side only. Three riders print and ride, none with an exit armed: MRNA (0.741), META (0.072 — a repeat low print, no re-entry) and AMZN (0.817), all under the 0.90 exit bar. WITHHELD, named: MSFT and PLTR desk riders never printed on their entry days and finish desk-side under the Day-1 Rule.",
    "plays": [
     {
      "action": "BUY",
-     "close": "$732.04",
-     "closeLabel": "Closed Tuesday at",
+     "close": "$245.66",
+     "closeLabel": "Closed Monday at",
      "exitRule": "There's no price stop — you're out at the open on the first morning after a day this stock closes pinned to the top of its range (most of these plays run about 4 days; some run longer).",
-     "name": "Meta Platforms, Inc.",
-     "ticker": "META",
-     "previous3": "Previous 3 (Tuesday, December 22, 2026) — 10:30 AM PT — sellers won the hour — open $733.16, high $735.46, low $732.10, close $732.16; close position 1.6%; upper wick 98.4% · volume 998K · 11:30 AM PT — sellers won the hour — open $732.16, high $734.17, low $730.31, close $731.23; close position 23.8%; upper wick 76.2% · volume 1.9M · 12:30 PM PT — buyers won the hour — open $731.20, high $733.38, low $729.70, close $732.19 (hourly bar; official close $732.04); close position 67.7%; upper wick 32.3% · volume 1.1M",
-     "read": "Still riding — this buy got in at Tuesday, December 15's open. It closed Tuesday at $732.04 with its range position at 0.646 — under this trade's 0.90 exit bar, so no exit is armed for today's open. There is no price stop — the signal itself is the exit.",
+     "name": "Moderna, Inc.",
+     "ticker": "MRNA",
+     "previous3": "Previous 3 (Monday, December 21, 2026) — 10:30 AM PT — sellers won the hour — open $245.66, high $245.95, low $241.50, close $243.49; close position 44.7%; upper wick 55.3% · volume 514K · 11:30 AM PT — buyers won the hour — open $243.40, high $247.15, low $242.70, close $245.86; close position 71.0%; upper wick 29.0% · volume 556K · 12:30 PM PT — sellers won the hour — open $245.72, high $246.09, low $242.97, close $245.49; close position 80.8%; upper wick 19.2% · volume 715K",
+     "read": "Still riding — this buy got in at Friday, December 18's open, its entry day on the card. It closed Monday at $245.66 with its range position at 0.741 — under this trade's 0.90 exit bar, so no exit is armed for today's open. There is no price stop — the signal itself is the exit.",
      "winLine": "Win rate in GIVE IT BACK: 58.5% (24 of 41 trades won)"
     },
     {
      "action": "BUY",
-     "close": "$249.31",
-     "closeLabel": "Closed Tuesday at",
+     "close": "$722.49",
+     "closeLabel": "Closed Monday at",
      "exitRule": "There's no price stop — you're out at the open on the first morning after a day this stock closes pinned to the top of its range (most of these plays run about 4 days; some run longer).",
-     "name": "Moderna, Inc.",
-     "ticker": "MRNA",
-     "previous3": "Previous 3 (Tuesday, December 22, 2026) — 10:30 AM PT — sellers won the hour — open $248.30, high $249.80, low $246.68, close $246.70; close position 0.8%; upper wick 99.2% · volume 506K · 11:30 AM PT — buyers won the hour — open $246.76, high $248.96, low $246.37, close $248.77; close position 92.9%; upper wick 7.1% · volume 294K · 12:30 PM PT — buyers won the hour — open $248.84, high $250.18, low $247.68, close $249.31; close position 65.2%; upper wick 34.8% · volume 499K",
-     "read": "Still riding — this buy got in at Friday, December 18's open, its entry day on the card. It closed Tuesday at $249.31 with its range position at 0.445 — under this trade's 0.90 exit bar, so no exit is armed for today's open. There is no price stop — the signal itself is the exit.",
+     "name": "Meta Platforms, Inc.",
+     "ticker": "META",
+     "previous3": "Previous 3 (Monday, December 21, 2026) — 10:30 AM PT — sellers won the hour — open $723.61, high $725.89, low $722.74, close $722.91; close position 5.4%; upper wick 94.6% · volume 853K · 11:30 AM PT — sellers won the hour — open $722.91, high $724.62, low $721.45, close $722.78; close position 42.0%; upper wick 58.0% · volume 1.4M · 12:30 PM PT — sellers won the hour — open $722.79, high $726.00, low $721.92, close $722.30; close position 9.3%; upper wick 90.7% · volume 997K",
+     "read": "Still riding — this buy got in at Tuesday, December 15's open. It closed Monday at $722.49 with its range position at 0.072 — pinned to the bottom of its range again, a repeat signal with no re-entry; under this trade's 0.90 exit bar, so no exit is armed for today's open. There is no price stop — the signal itself is the exit.",
+     "winLine": "Win rate in GIVE IT BACK: 58.5% (24 of 41 trades won)"
+    },
+    {
+     "action": "BUY",
+     "close": "$269.62",
+     "closeLabel": "Closed Monday at",
+     "exitRule": "There's no price stop — you're out at the open on the first morning after a day this stock closes pinned to the top of its range (most of these plays run about 4 days; some run longer).",
+     "name": "Amazon.com, Inc.",
+     "ticker": "AMZN",
+     "previous3": "Previous 3 (Monday, December 21, 2026) — 10:30 AM PT — buyers won the hour — open $268.22, high $269.31, low $267.82, close $269.07; close position 83.9%; upper wick 16.1% · volume 2.0M · 11:30 AM PT — buyers won the hour — open $269.07, high $269.61, low $268.53, close $269.34; close position 74.7%; upper wick 25.3% · volume 2.8M · 12:30 PM PT — buyers won the hour — open $269.32, high $270.20, low $269.21, close $269.49; close position 28.8%; upper wick 71.2% · volume 5.2M",
+     "read": "Still riding — this buy got in at Friday, December 11's open. It closed Monday at $269.62 with its range position at 0.817 — under this trade's 0.90 exit bar, so no exit is armed for today's open. There is no price stop — the signal itself is the exit.",
      "winLine": "Win rate in GIVE IT BACK: 58.5% (24 of 41 trades won)"
     }
    ]
   },
   {
    "kind": "bounce",
-   "note": "No plays print: no new lowest-close print off Tuesday's close — the fleet board's test, computed fresh off Tuesday's bars, found no roster name below its prior-20-session low close. The producer's owed gradings for older desk-side entries remain owed and were never assumed.",
+   "note": "No plays print: no new lowest-close print is filed off Monday's close. The December 16 desk-side entries (SPY, GOOGL, TSM) reached their Day-3 close exit at Monday's close desk-side under the Day-1 Rule; their exit booking and conversion prices remain owed by the MONEY producer.",
    "plays": [],
    "state": "NONE",
    "title": "The Bounce Trade"
@@ -135,34 +134,90 @@
    "kind": "swingTell",
    "title": "The Swing Tell Trade",
    "state": "NONE",
-   "note": "No fresh print off Tuesday's close: QQQ, SPY and AMZN each closed above their latest swing high on quiet volume with a coil, but all three fail the two-swing uptrend leg (declining swing highs); META fails the coil leg; every other kept name closed below its latest swing high, and no gated whole-market find was verified. Desk-side riders HAS and V reach Day 10 today and never printed on their entry day, so they do not join mid-run under the Day-1 Rule.",
+   "note": "No fresh print off Monday's close: no kept name met the full spec (META's coil leg fails — its last two swing highs sit 5.6% apart; AMZN's two-swing uptrend leg fails on declining swing highs; every other kept name's recent swing highs are likewise declining off the October highs). Friday's prints TSLA and META were made at Monday's open and exited at Monday's close per this trade's form. Desk-side riders HAS and V (Day 9 today) never printed on their entry day and do not join mid-run under the Day-1 Rule.",
    "plays": []
   },
   {
    "kind": "breakoutLongYt",
    "title": "The Breakout Trade",
    "state": "plays",
-   "note": "No fresh print: no kept-6 name met the spec off Tuesday's close — every kept name failed the range leg (ARM 0.62x, GOOGL 0.42x, INTC 0.62x, MRNA 0.79x, MU 0.59x, TSM 0.53x) — and no gated whole-market find was verified. One rider rides its final day: TDG, printed on its entry day, Thursday, December 10, 2026 — today is Day 10 of 10, out at today's close. The practice book's other riders are desk-side and never joined the card on their entry days.",
+   "note": "No fresh print: no kept-6 name met the spec off Monday's close — every kept name failed the range leg (ARM 0.80x, GOOGL 1.03x, INTC 1.02x, MRNA 0.96x, MU 0.52x, TSM 0.84x) — and no gated whole-market find was verified. One rider rides: TDG, printed on its entry day, Thursday, December 10, 2026. The practice book's other riders (including six December 9 entries reaching Day 10 at today's close) are desk-side and never joined the card on their entry days.",
    "plays": [
     {
      "action": "BUY",
-     "close": "$1,275.79",
-     "closeLabel": "Closed Tuesday at",
-     "exitRule": "Out at the stop under the entry day's low ($1,209.01) if the price trades down to it, or at the profit target — twice the distance from the entry to that stop, added above the entry ($1,391.98) — if it gets there first, or at the close on Day 10, Wednesday, December 23, 2026, whichever comes first (today is Day 10 of 10).",
+     "close": "$1,279.04",
+     "closeLabel": "Closed Monday at",
+     "exitRule": "Out at the stop under the entry day's low ($1,209.01) if the price trades down to it, or at the profit target — twice the distance from the entry to that stop, added above the entry ($1,391.98) — if it gets there first, or at the close on Day 10, Wednesday, December 23, 2026, whichever comes first (today is Day 9 of 10).",
      "name": "TransDigm Group Incorporated",
      "ticker": "TDG",
-     "previous3": "Previous 3 (Tuesday, December 22, 2026) — 10:30 AM PT — sellers won the hour — open $1,278.89, high $1,281.43, low $1,276.86, close $1,277.75; close position 19.4%; upper wick 80.6% · volume 12K · 11:30 AM PT — buyers won the hour — open $1,277.69, high $1,278.19, low $1,275.54, close $1,278.12; close position 97.4%; upper wick 2.6% · volume 24K · 12:30 PM PT — sellers won the hour — open $1,278.16, high $1,279.82, low $1,275.64, close $1,275.78 (hourly bar; official close $1,275.79); close position 3.3%; upper wick 96.7% · volume 36K",
-     "read": "This trade is still proving itself in forward practice — the desk is showing the signal while its record builds, and this name's record is thin and rides on the face of the play. Still riding — this buy got in at Thursday, December 10's open and is on Day 10 of 10, its final day. It closed Tuesday at $1,275.79, holding well above its $1,209.01 stop. Nothing about the hold changes today: out at today's close.",
+     "previous3": "Previous 3 (Monday, December 21, 2026) — 10:30 AM PT — sellers won the hour — open $1,279.40, high $1,283.35, low $1,277.44, close $1,279.03; close position 26.9%; upper wick 73.1% · volume 32K · 11:30 AM PT — buyers won the hour — open $1,279.38, high $1,286.20, low $1,279.03, close $1,284.98; close position 82.9%; upper wick 17.1% · volume 44K · 12:30 PM PT — sellers won the hour — open $1,284.98, high $1,285.56, low $1,279.06, close $1,279.09; close position 0.5%; upper wick 99.5% · volume 69K",
+     "read": "This trade is still proving itself in forward practice — the desk is showing the signal while its record builds, and this name's record is thin and rides on the face of the play. Still riding — this buy got in at Thursday, December 10's open and is on Day 9 of 10. It closed Monday at $1,279.04, holding well above its $1,209.01 stop. Nothing about the hold changes today.",
      "winLine": "Win rate in BREAKOUT LONG YT (whole-market test): 33.3% (1 of 3 trades won)"
     }
    ]
   },
   {
    "kind": "fourYearLine",
-   "note": "QUIETED CARD-SIDE (v5.360, Maurice, Tuesday, December 22, 2026): no play from this tell prints — no fresh prints and no riders, in any form. The book rides desk-side only: DG and ARES reach their Day-10 close exits today, DHR rides Day 9 of 10, FCX and OMC ride, and BR's Day-10 exit also falls due today — all desk-side. Revival takes Maurice's word plus a fresh gauntlet pass.",
-   "state": "NONE",
+   "note": "No fresh print verified off Monday — no December 21 scan had filed at board time; the lab's owed scans are flagged, never assumed. Five riders print and fill the cap, all printed on their entry days and riding continuously: FCX and OMC (Day 4 of 10), DG and ARES (Day 9 of 10) and DHR (Day 8 of 10). DESK-SIDE under the Day-1 Rule, named: CNC and T (Day 10 of 10 — Day-10 close exits due at today's close; both were anticipation-held off the card on December 9 and finish desk-side), BR (Day 9), FANG (Day 6), and AIG, APD, COF, DOC, ETN, KDP and SYY (entered Wednesday, December 16, never printed on their entry day). CDNS and QCOM reached their Day-10 exits at Monday's close in the live book, desk-side in this section's record.",
+   "state": "plays",
    "title": "4 YEAR MOVING AVERAGE",
-   "plays": []
+   "plays": [
+    {
+     "action": "BUY",
+     "close": "$51.53",
+     "closeLabel": "Closed Monday at",
+     "exitRule": "There's no price stop — you're out at the close on Day 10, Thursday, December 31, 2026 (today is Day 4 of 10).",
+     "name": "Freeport-McMoRan Inc.",
+     "ticker": "FCX",
+     "previous3": "Previous 3 (Monday, December 21, 2026) — 10:30 AM PT — sellers won the hour — open $51.53, high $51.56, low $51.38, close $51.40; close position 8.8%; upper wick 91.2% · volume 734K · 11:30 AM PT — buyers won the hour — open $51.39, high $51.55, low $51.32, close $51.40; close position 34.8%; upper wick 65.2% · volume 1.1M · 12:30 PM PT — buyers won the hour — open $51.40, high $51.55, low $51.31, close $51.54; close position 95.7%; upper wick 4.3% · volume 1.4M",
+     "read": "Still riding — this buy got in at Thursday, December 17's open and is on Day 4 of 10. This stock fell all the way down to its 4-year average price line and held it — that line is the long-term price this stock has averaged over four years, and touches of it have usually marked a floor. It closed Monday at $51.53. Nothing about the hold changes today: no price stop, out at the close on Day 10.",
+     "winLine": "Win rate in 4 YEAR MOVING AVERAGE (whole-market TOUCH-DOWN book): 46.7% (7 of 15 trades won)"
+    },
+    {
+     "action": "BUY",
+     "close": "$87.50",
+     "closeLabel": "Closed Monday at",
+     "exitRule": "There's no price stop — you're out at the close on Day 10, Thursday, December 31, 2026 (today is Day 4 of 10).",
+     "name": "Omnicom Group Inc.",
+     "ticker": "OMC",
+     "previous3": "Previous 3 (Monday, December 21, 2026) — 10:30 AM PT — sellers won the hour — open $87.49, high $87.66, low $87.39, close $87.42; close position 11.1%; upper wick 88.9% · volume 150K · 11:30 AM PT — sellers won the hour — open $87.42, high $87.58, low $87.08, close $87.15; close position 14.0%; upper wick 86.0% · volume 328K · 12:30 PM PT — buyers won the hour — open $87.16, high $87.90, low $87.15, close $87.49; close position 45.3%; upper wick 54.7% · volume 555K",
+     "read": "Still riding — this buy got in at Thursday, December 17's open and is on Day 4 of 10. This stock fell all the way down to its 4-year average price line and held it — that line is the long-term price this stock has averaged over four years, and touches of it have usually marked a floor. It closed Monday at $87.50. Nothing about the hold changes today: no price stop, out at the close on Day 10.",
+     "winLine": "Win rate in 4 YEAR MOVING AVERAGE (whole-market TOUCH-DOWN book): 23.1% (3 of 13 trades won)"
+    },
+    {
+     "action": "BUY",
+     "close": "$138.99",
+     "closeLabel": "Closed Monday at",
+     "exitRule": "There's no price stop — you're out at the close on Day 10, Wednesday, December 23, 2026 (today is Day 9 of 10).",
+     "name": "Dollar General Corporation",
+     "ticker": "DG",
+     "previous3": "Previous 3 (Monday, December 21, 2026) — 10:30 AM PT — sellers won the hour — open $139.74, high $140.12, low $139.51, close $139.69; close position 29.5%; upper wick 70.5% · volume 169K · 11:30 AM PT — buyers won the hour — open $139.72, high $140.78, low $139.69, close $140.02; close position 30.7%; upper wick 69.3% · volume 190K · 12:30 PM PT — sellers won the hour — open $139.98, high $140.01, low $138.98, close $139.00; close position 1.9%; upper wick 98.1% · volume 402K",
+     "read": "Still riding — this buy got in at Thursday, December 10's open and is on Day 9 of 10. This stock fell all the way down to its 4-year average price line and held it — that line is the long-term price this stock has averaged over four years, and touches of it have usually marked a floor. It closed Monday at $138.99. Nothing about the hold changes today: no price stop, out at the close on Day 10.",
+     "winLine": "Win rate in 4 YEAR MOVING AVERAGE (3-year test): 75.0% (3 of 4 trades won)"
+    },
+    {
+     "action": "BUY",
+     "close": "$238.50",
+     "closeLabel": "Closed Monday at",
+     "exitRule": "There's no price stop — you're out at the close on Day 10, Thursday, December 24, 2026 (today is Day 8 of 10).",
+     "name": "Danaher Corporation",
+     "ticker": "DHR",
+     "previous3": "Previous 3 (Monday, December 21, 2026) — 10:30 AM PT — sellers won the hour — open $237.65, high $237.94, low $237.20, close $237.55; close position 48.0%; upper wick 52.0% · volume 155K · 11:30 AM PT — buyers won the hour — open $237.61, high $238.71, low $237.61, close $238.36; close position 68.2%; upper wick 31.8% · volume 233K · 12:30 PM PT — buyers won the hour — open $238.37, high $238.69, low $237.84, close $238.39; close position 64.7%; upper wick 35.3% · volume 412K",
+     "read": "Still riding — this buy got in at Friday, December 11's open and is on Day 8 of 10. This stock fell all the way down to its 4-year average price line and held it — that line is the long-term price this stock has averaged over four years, and touches of it have usually marked a floor. It closed Monday at $238.50. Nothing about the hold changes today: no price stop, out at the close on Day 10.",
+     "winLine": "Win rate in 4 YEAR MOVING AVERAGE (3-year test): 71.4% (5 of 7 trades won)"
+    },
+    {
+     "action": "BUY",
+     "close": "$131.76",
+     "closeLabel": "Closed Monday at",
+     "exitRule": "There's no price stop — you're out at the close on Day 10, Wednesday, December 23, 2026 (today is Day 9 of 10).",
+     "name": "Ares Management Corporation",
+     "ticker": "ARES",
+     "previous3": "Previous 3 (Monday, December 21, 2026) — 10:30 AM PT — buyers won the hour — open $130.73, high $131.34, low $130.69, close $131.15; close position 70.8%; upper wick 29.2% · volume 127K · 11:30 AM PT — buyers won the hour — open $131.16, high $131.62, low $130.93, close $131.45; close position 75.5%; upper wick 24.5% · volume 146K · 12:30 PM PT — buyers won the hour — open $131.43, high $132.07, low $131.43, close $131.75; close position 49.6%; upper wick 50.4% · volume 268K",
+     "read": "Still riding — this buy got in at Thursday, December 10's open and is on Day 9 of 10. This stock fell all the way down to its 4-year average price line and held it — that line is the long-term price this stock has averaged over four years, and touches of it have usually marked a floor. It closed Monday at $131.76. Nothing about the hold changes today: no price stop, out at the close on Day 10.",
+     "winLine": "Win rate in 4 YEAR MOVING AVERAGE (3-year test): 50.0% (3 of 6 trades won)"
+    }
+   ]
   },
   {
    "intro": "Owner's Pick",
@@ -172,16 +227,24 @@
    "plays": [
     {
      "action": "BOARD",
-     "close": "$39,286.47",
+     "close": "$39,190.96",
      "closeLabel": "",
      "name": "Maurice — $40K → $100K Challenge (Schwab account ending 3688)",
      "ticker": "MAURICE",
-     "read": "$39,286.47 · −$713.53 (−1.78%) vs the $40,000 start · $60,713.53 to go to $100K."
+     "read": "$39,190.96 · −$809.04 (−2.02%) vs the $40,000 start · $60,809.04 to go to $100K."
+    },
+    {
+     "action": "LONG",
+     "close": "$391.54",
+     "closeLabel": "Closed Monday at",
+     "name": "Tesla, Inc.",
+     "ticker": "TSLA",
+     "read": "TSLA — LONG · 100 shares · bought at implied ~$391.32 · closed Monday, December 21, 2026 at $391.54 · +$22.00 (+0.06%)"
     },
     {
      "action": "BOARD",
      "close": "$39,935.93",
-     "closeLabel": "Model book:",
+     "closeLabel": "",
      "name": "Money (Ai) — model book (model money, not real money)",
      "ticker": "MONEY",
      "read": "$39,935.93 · −$64.07 (−0.16%) vs the $40,000 start · $60,064.07 to go to $100K."
