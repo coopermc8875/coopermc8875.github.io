@@ -142,15 +142,15 @@
      "closeLabel": "",
      "name": "Maurice — $40K → $100K Challenge (Schwab account ending 3688)",
      "ticker": "MAURICE",
-     "read": "$35,802.66 · −$4,197.34 (−10.49%) vs the $40,000 start · $64,197.34 to go to $100K."
+     "read": "$37,187.14 · −$2,812.86 (−7.03%) vs the $40,000 start · $62,812.86 to go to $100K."
     },
     {
      "action": "SHORT",
-     "close": "$40.08",
-     "closeLabel": "Closed Wednesday at",
+     "close": "$38.4512",
+     "closeLabel": "Marked at entry",
      "name": "MP Materials Corp.",
      "ticker": "MP",
-     "read": "MP — SHORT · 850 shares · shorted at avg $38.4512 · closed Wednesday at $40.08 · −$1,384.48 (−4.24%)"
+     "read": "MP — SHORT · 850 shares · shorted at avg $38.4512 · marked at its entry price $38.4512 · $0.00 (0.00%)"
     },
     {
      "action": "BOARD",
