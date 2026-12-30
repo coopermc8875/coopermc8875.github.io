@@ -1,155 +1,188 @@
 {
- "sessionDate": "2026-12-29",
- "dateLabel": "Tuesday, December 29, 2026",
- "gradedLine": "TUESDAY, DECEMBER 29, 2026",
- "priceStamp": {
-  "closeDateLabel": "Monday, December 28, 2026",
-  "closeTime": "1:00 PM PT",
-  "checkedAtTime": "5:30 AM PT",
-  "checkedAtDateLabel": "Tuesday, December 29, 2026"
- },
- "sections": [
-  {
-   "kind": "pounce",
-   "state": "NONE",
-   "title": "The Pounce Trade",
-   "note": "No new fire off Monday's close. The LLY ACT stands behind Maurice's TSLA-first allocation ruling and books only on his word — not a card play. Pounce plays do not ride.",
-   "plays": []
+  "sessionDate": "2026-12-30",
+  "dateLabel": "Wednesday, December 30, 2026",
+  "gradedLine": "WEDNESDAY, DECEMBER 30, 2026",
+  "priceStamp": {
+    "checkedAtDateLabel": "Wednesday, December 30, 2026",
+    "checkedAtTime": "5:27 AM PT",
+    "closeDateLabel": "Tuesday, December 29, 2026",
+    "closeTime": "1:00 PM PT"
   },
-  {
-   "kind": "spyqqq",
-   "state": "plays",
-   "title": "SPY & QQQ",
-   "plays": [
+  "sections": [
     {
-     "action": "BUY",
-     "close": "$738.58",
-     "closeLabel": "Closed Monday at",
-     "exitRule": "Out at the close (1:00 PM PT) on Tuesday, December 29, 2026.",
-     "name": "SPDR S&P 500 ETF Trust",
-     "ticker": "SPY",
-     "previous3": "Previous 3 (Monday, December 28, 2026) — 10:30 AM PT — buyers won the hour — open $737.89, high $738.83, low $737.57, close $738.71; close position 90.4%; upper wick 9.6% · volume 3.6M · 11:30 AM PT — sellers won the hour — open $738.72, high $739.12, low $738.28, close $738.56; close position 33.3%; upper wick 47.5% · volume 3.4M · 12:30 PM PT — buyers won the hour — open $738.56, high $739.05, low $737.58, close $738.65 (hourly bar; official close $738.58); close position 72.8%; upper wick 27.2% · volume 6.6M",
-     "read": "Monday gapped down, flushed to $734.78, and buyers spent the day climbing back — the final three hours went buyer, pause, buyer, the last and heaviest hour held the recovery, and the close ($738.58) sat back above both governing averages after flushing under them intraday. That is a bought flush, and the overnight test so far is mild (premarket cash $737.62, -0.13%). Flagged openly: Monday still closed red (-0.22%) and premarket sits under Monday's close — the first hour has to prove the recovery is still alive. Risk pairing on the Read: Risk On (RISKY-TECH) — BUY. It's a good buy in my opinion. CONFIRM: the first hour holds above $737.40 (the 200-session average) and pushes through $739.12 (Monday's high) — the recovery is continuing and the buy is working. KILL: an hourly close below $734.78 (Monday's low) — the flush low has failed and the buy is done. Out at today's close either way."
+      "kind": "pounce",
+      "state": "NONE",
+      "title": "The Pounce Trade",
+      "note": "No new fire off Tuesday's close. The LLY ACT stands behind Maurice's TSLA-first allocation ruling and books only on his word — not a card play. Pounce plays do not ride.",
+      "plays": []
     },
     {
-     "action": "BUY",
-     "close": "$678.67",
-     "closeLabel": "Closed Monday at",
-     "exitRule": "Out at the close (1:00 PM PT) on Tuesday, December 29, 2026.",
-     "name": "Invesco QQQ Trust",
-     "ticker": "QQQ",
-     "previous3": "Previous 3 (Monday, December 28, 2026) — 10:30 AM PT — buyers won the hour — open $676.66, high $678.29, low $676.52, close $678.02; close position 84.8%; upper wick 15.2% · volume 2.2M · 11:30 AM PT — sellers won the hour, narrowly — open $678.04, high $678.57, low $677.42, close $677.99; close position 49.1%; upper wick 46.1% · volume 2.0M · 12:30 PM PT — buyers won the hour — open $677.98, high $679.38, low $677.05, close $678.70 (hourly bar; official close $678.67); close position 70.8%; upper wick 29.2% · volume 4.1M",
-     "read": "The same bought-flush shape as SPY, off a deeper flush: Monday's $672.19 low was recovered in full, the final three hours went buyer, flat, buyer, and the heaviest final hour closed at the day's high end. Flagged openly: QQQ remains below its 200-session average ($688.96), its overnight fade is the deeper of the two (NQ -0.37%, premarket cash $676.28), and Monday still closed red (-0.32%). Risk pairing on the Read: Risk On (RISKY-TECH) — BUY. It's a good buy in my opinion. CONFIRM: the first hour holds above $676.19 (Monday's open) and pushes through $679.38 (Monday's high) — the recovery is continuing and the buy is working. KILL: an hourly close below $672.19 (Monday's low) — the flush low has failed and the buy is done. Out at today's close either way."
-    }
-   ]
-  },
-  {
-   "kind": "dailyReads",
-   "state": "plays",
-   "title": "DAILY READS",
-   "plays": [
-    {
-     "action": "BUY",
-     "close": "$484.13",
-     "closeLabel": "Closed Monday at",
-     "exitRule": "Your Exit: you're out at $479.10 if an hourly close crosses it — or at the close (1:00 PM PT) on Tuesday, December 29, 2026 if it never does.",
-     "name": "Advanced Micro Devices, Inc.",
-     "ticker": "AMD",
-     "previous3": "Previous 3 (Monday, December 28, 2026) — 10:30 AM PT — buyers won the hour — open $472.24, high $478.17, low $471.83, close $477.20; close position 84.7%; upper wick 15.3% · volume 1.5M · 11:30 AM PT — buyers won the hour — open $477.15, high $480.73, low $476.80, close $479.98; close position 80.8%; upper wick 19.2% · volume 1.6M · 12:30 PM PT — buyers won the hour — open $479.97, high $486.53, low $479.10, close $484.40 (hourly bar; official close $484.13); close position 71.3%; upper wick 28.7% · volume 2.3M",
-     "read": "Three straight buyer hours, closes rising every hour ($477.20, $479.98, $484.40), close positions 84.7%, 80.8% and 71.3%, and volume rising every hour into the close — the cleanest progression on the bench on a day the indexes bought their flush. It's a good buy in my opinion. CONFIRM: the first hour holds above $484.13 (Monday's close) — the progression is continuing and the long is working. KILL: an hourly close below $479.10 (Monday's final-hour low) — the buyer progression has failed and the long is done."
-    }
-   ]
-  },
-  {
-   "kind": "plays",
-   "state": "NONE",
-   "title": "The Connors Trade",
-   "note": "No fresh print and no rider: MRNA printed RSI(2) 9.8 above its 200-day average but is out of the list book under the Nov 18 kept-16 ruling (logged not eligible), and MU's RSI(2) 5.4 closed below its 200-day average, so no long leg; the book is flat.",
-   "plays": []
-  },
-  {
-   "kind": "fallingKnife",
-   "state": "NONE",
-   "title": "Falling Knife Trade",
-   "note": "Paused — Money took this trade off the card while the market is falling hard. It comes back when the tape settles. Desk-side state only, per the Dec 28 fleet board: LUV Day 9 today, the Dec 17 entries Day 8, Dec 18 entries Day 7, Dec 21 entries Day 6, Dec 22 entries Day 5, Dec 24 entries Day 3 — none prints while the pause stands, and all started desk-side in any case.",
-   "plays": []
-  },
-  {
-   "kind": "washout",
-   "state": "NONE",
-   "title": "THE WASHOUT TRADE",
-   "note": "No fresh print and no riders: the live Washout book, read directly this morning, stands — Open plays: none; Pending entries: none — and Monday's whole-market check found exactly one name down 5% or more (MRNA -6.39%, not a LABU-spec print; LABU -3.67%, short of the bar).",
-   "plays": []
-  },
-  {
-   "kind": "giveItBack",
-   "state": "plays",
-   "title": "The Snap-Back Trade",
-   "plays": [
-    {
-     "action": "BUY",
-     "close": "$729.11",
-     "closeLabel": "Closed Monday at",
-     "exitRule": "There's no price stop — you're out at the open on the first morning after a day this stock closes pinned to the top of its range (most of these plays run about 4 days; some run longer).",
-     "name": "Meta Platforms, Inc.",
-     "ticker": "META",
-     "previous3": "Previous 3 (Monday, December 28, 2026) — 10:30 AM PT — sellers won the hour — open $732.05, high $733.00, low $729.68, close $730.53; close position 25.6%; upper wick 74.4% · volume 0.7M · 11:30 AM PT — sellers won the hour — open $730.57, high $730.61, low $728.29, close $729.03; close position 31.9%; upper wick 68.1% · volume 0.7M · 12:30 PM PT — buyers won the hour — open $729.02, high $729.42, low $727.11, close $729.09; close position 85.7%; upper wick 14.3% · volume 0.8M",
-     "read": "Still riding — this buy got in at $673.60 on Tuesday, December 15, 2026. It closed Monday at $729.11 with its range position at 0.646 — under this trade's 0.90 exit bar, so no exit is armed for today's open. There is no price stop — the signal itself is the exit.",
-     "winLine": "Win rate in GIVE IT BACK: 58.5% (24 of 41 trades won)"
-    }
-   ]
-  },
-  {
-   "kind": "bounce",
-   "state": "NONE",
-   "title": "The Bounce Trade",
-   "note": "No plays print: no new lowest-close print off Monday's close — the fleet board's fresh test found no roster name below its prior-20-session low close.",
-   "plays": []
-  },
-  {
-   "kind": "swingTell",
-   "state": "NONE",
-   "title": "The Swing Tell Trade",
-   "note": "No fresh print off Monday's close: no kept-roster name met the full spec, and no gated whole-market find was verified. Desk-side riders HAS and V Day-10 exit bookings remain owed by the producer.",
-   "plays": []
-  },
-  {
-   "kind": "breakoutLongYt",
-   "state": "NONE",
-   "title": "The Breakout Trade",
-   "note": "No fresh print: no kept name met the spec off Monday's close — every kept name failed the range leg (widest INTC 1.03x). SHOP and UAL reached Day 10 on Monday desk-side, never printed on their entry days; grading owed.",
-   "plays": []
-  },
-  {
-   "kind": "fourYearLine",
-   "state": "NONE",
-   "title": "4 YEAR MOVING AVERAGE",
-   "note": "QUIETED CARD-SIDE (v5.360, Maurice, Tuesday, December 22, 2026): no play from this tell prints — no fresh prints and no riders, in any form. The book rides desk-side only: Day-10 exit bookings (DHR, ARES, BR and older holds) remain owed by the lab. Revival takes Maurice's word plus a fresh gauntlet pass.",
-   "plays": []
-  },
-  {
-   "intro": "Owner's Pick",
-   "kind": "special",
-   "state": "plays",
-   "title": "SPECIAL PLAY",
-   "plays": [
-    {
-     "action": "BOARD",
-     "close": "$37,187.14",
-     "closeLabel": "",
-     "name": "Maurice — $40K → $100K Challenge (Schwab account ending 3688)",
-     "ticker": "MAURICE",
-     "read": "$37,187.14 · −$2,812.86 (−7.03%) vs the $40,000 start · $62,812.86 to go to $100K."
+      "kind": "spyqqq",
+      "state": "plays",
+      "title": "SPY & QQQ",
+      "plays": [
+        {
+          "action": "BUY",
+          "close": "$736.27",
+          "closeLabel": "Closed Tuesday at",
+          "exitRule": "Out at the close (1:00 PM PT) on Wednesday, December 30, 2026.",
+          "name": "SPDR S&P 500 ETF Trust",
+          "ticker": "SPY",
+          "previous3": "Previous 3 (Tuesday, December 29, 2026) — 10:30 AM PT — sellers won the hour — open $735.44, high $735.78, low $734.55, close $734.92; close position 30.1%; upper wick 69.9% · volume 4.4M · 11:30 AM PT — buyers won the hour — open $734.92, high $736.33, low $734.90, close $736.24; close position 93.7%; upper wick 6.3% · volume 4.6M · 12:30 PM PT — buyers won the hour, narrowly — open $736.24, high $736.61, low $735.88, close $736.25 (hourly bar; official close $736.27); close position 50.7%; upper wick 49.3% · volume 6.5M",
+          "read": "Tuesday sold off into the early afternoon, printed its low at $734.55, then recovered seller, buyer, buyer over the final three hours — the recovery hour closed at 93.7% of its range off the day's low, the heaviest final hour held it, and the overnight tape is bouncing (premarket $737.32, +0.14%) rather than extending the slide. Flagged openly: Tuesday still closed red (-0.31%), the close ($736.27) slipped back under both governing averages ($737.41 / $737.77), and Tuesday's same buy lost -0.19% — this is a recovery call, not a trend call. Risk pairing on the Read: Risk On (RISKY-TECH) — BUY. It's a good buy in my opinion. CONFIRM: the first hour holds above $737.77 (the 200-session average) and pushes through $738.67 (Tuesday's high) — the recovery is continuing and the buy is working. KILL: an hourly close below $734.55 (Tuesday's low) — the recovery low has failed and the buy is done. Out at today's close either way."
+        },
+        {
+          "action": "BUY",
+          "close": "$674.72",
+          "closeLabel": "Closed Tuesday at",
+          "exitRule": "Out at the close (1:00 PM PT) on Wednesday, December 30, 2026.",
+          "name": "Invesco QQQ Trust",
+          "ticker": "QQQ",
+          "previous3": "Previous 3 (Tuesday, December 29, 2026) — 10:30 AM PT — sellers won the hour — open $675.13, high $675.24, low $673.29, close $673.41; close position 6.2%; upper wick 93.8% · volume 2.4M · 11:30 AM PT — buyers won the hour — open $673.42, high $674.81, low $673.35, close $674.56; close position 82.9%; upper wick 17.1% · volume 3.7M · 12:30 PM PT — buyers won the hour — open $674.56, high $675.04, low $673.88, close $674.66 (hourly bar; official close $674.72); close position 67.2%; upper wick 32.8% · volume 3.7M",
+          "read": "The same shape as SPY, deeper: Tuesday's final three hours went seller, buyer, buyer — the first of the three closed on its low at $673.41, buyers took everything after it, and QQQ's overnight bounce is the stronger of the two (NQ +0.51%, premarket cash $678.12, +0.50%). Flagged openly: QQQ remains well below its 200-session average ($689.36, -2.12%), Tuesday closed red (-0.58%), and Tuesday's same buy lost -0.26%. Risk pairing on the Read: Risk On (RISKY-TECH) — BUY. It's a good buy in my opinion. CONFIRM: the first hour holds above $676.47 (Tuesday's open) and pushes through $679.33 (Tuesday's high) — the recovery is continuing and the buy is working. KILL: an hourly close below $673.30 (Tuesday's low) — the recovery low has failed and the buy is done. Out at today's close either way."
+        }
+      ]
     },
     {
-     "action": "BOARD",
-     "close": "$39,935.93",
-     "closeLabel": "",
-     "name": "Money (Ai) — model book (model money, not real money)",
-     "ticker": "MONEY",
-     "read": "$39,935.93 · −$64.07 (−0.16%) vs the $40,000 start · $60,064.07 to go to $100K."
+      "kind": "dailyReads",
+      "state": "plays",
+      "title": "DAILY READS",
+      "plays": [
+        {
+          "action": "BUY",
+          "close": "$208.53",
+          "closeLabel": "Closed Tuesday at",
+          "exitRule": "Your Exit: you're out at $206.86 if an hourly close crosses it — or at the close (1:00 PM PT) on Wednesday, December 30, 2026 if it never does.",
+          "name": "Palantir Technologies Inc.",
+          "ticker": "PLTR",
+          "previous3": "Previous 3 (Tuesday, December 29, 2026) — 10:30 AM PT — sellers won the hour — open $208.08, high $208.30, low $206.87, close $207.08; close position 14.7%; upper wick 85.3% · volume 0.9M · 11:30 AM PT — buyers won the hour — open $207.03, high $207.79, low $206.86, close $207.71; close position 91.4%; upper wick 8.6% · volume 0.7M · 12:30 PM PT — buyers won the hour — open $207.69, high $208.63, low $207.63, close $208.51 (hourly bar; official close $208.53); close position 88.0%; upper wick 12.0% · volume 1.3M",
+          "read": "Seller, buyer, buyer over the final three hours, closes rising every hour ($207.08, $207.71, $208.51), close positions 14.7%, 91.4% and 88.0%, and the heaviest volume of the three in the final hour — and it did it on a day both indexes closed red, finishing +0.83% at $208.53. That is relative strength inside the same late recovery the index Read is calling. It's a good buy in my opinion. CONFIRM: the first hour holds above $208.53 (Tuesday's close) — the progression is continuing and the long is working. KILL: an hourly close below $206.86 (Tuesday's recovery-hours low) — the buyer progression has failed and the long is done."
+        }
+      ]
+    },
+    {
+      "kind": "plays",
+      "state": "NONE",
+      "title": "The Connors Trade",
+      "note": "No fresh print and no rider: no kept-16 name above its 200-day average printed RSI(2) under 10 off Tuesday's close (MU 1.5 and TSM 9.3 both closed below their 200-day averages; TSLA 10.5 missed the under-10 bar), and the kept-16 book is flat. The whole-market practice book's BEN / FLEX short pendings are desk-side, not this book.",
+      "plays": []
+    },
+    {
+      "kind": "fallingKnife",
+      "state": "NONE",
+      "title": "Falling Knife Trade",
+      "note": "Paused — Money took this trade off the card while the market is falling hard. It comes back when the tape settles. Desk-side state only, per the Dec 29 fleet board: LUV Day 10 today, the Dec 17 entries Day 9, Dec 18 entries Day 8, Dec 21 entries Day 7, Dec 22 entries Day 6, Dec 24 entries Day 4 — none prints while the pause stands, and all started desk-side in any case. Tonight's hunt runs 5:45 PM PT; its prints are owed, never assumed.",
+      "plays": []
+    },
+    {
+      "kind": "washout",
+      "state": "NONE",
+      "title": "THE WASHOUT TRADE",
+      "note": "No fresh print and no riders: the live Washout book, read directly this morning, stands — Open plays: none; Pending entries: none — and Tuesday's whole-market check found exactly two names down 5% or more (SOXL -6.28% and ALAB -5.31%, neither a LABU-spec print; LABU -1.13%, short of the bar).",
+      "plays": []
+    },
+    {
+      "kind": "giveItBack",
+      "state": "plays",
+      "title": "The Snap-Back Trade",
+      "plays": [
+        {
+          "action": "BUY",
+          "close": "$712.35",
+          "closeLabel": "Closed Tuesday at",
+          "exitRule": "There's no price stop — you're out at the open on the first morning after a day this stock closes pinned to the top of its range (most of these plays run about 4 days; some run longer).",
+          "name": "Micron Technology, Inc.",
+          "ticker": "MU",
+          "previous3": "Previous 3 (Tuesday, December 29, 2026) — 10:30 AM PT — sellers won the hour — open $716.68, high $716.93, low $711.75, close $712.98; close position 23.7%; upper wick 76.3% · volume 3.5M · 11:30 AM PT — sellers won the hour — open $712.95, high $715.68, low $710.71, close $711.78; close position 21.5%; upper wick 78.5% · volume 3.2M · 12:30 PM PT — buyers won the hour — open $711.74, high $713.41, low $708.87, close $712.35; close position 76.7%; upper wick 23.3% · volume 3.5M",
+          "read": "Fresh print — this buy gets in at today's open. This stock closed Tuesday at $712.35, down -4.54% on the day, with its close pinned at 0.092 of its range — the floor of its own bar, which is this trade's buy signal. There is no price stop — the signal itself is the exit.",
+          "winLine": "Win rate in GIVE IT BACK: 68.6% (24 of 35 trades won)"
+        },
+        {
+          "action": "BUY",
+          "close": "$342.54",
+          "closeLabel": "Closed Tuesday at",
+          "exitRule": "There's no price stop — you're out at the open on the first morning after a day this stock closes pinned to the top of its range (most of these plays run about 4 days; some run longer).",
+          "name": "Taiwan Semiconductor Manufacturing Company Limited",
+          "ticker": "TSM",
+          "previous3": "Previous 3 (Tuesday, December 29, 2026) — 10:30 AM PT — sellers won the hour — open $343.76, high $343.78, low $342.37, close $342.44; close position 5.0%; upper wick 95.0% · volume 0.7M · 11:30 AM PT — buyers won the hour — open $342.48, high $343.69, low $342.40, close $343.20; close position 62.0%; upper wick 38.0% · volume 0.5M · 12:30 PM PT — sellers won the hour — open $343.15, high $343.62, low $342.47, close $342.55 (hourly bar; official close $342.54); close position 7.0%; upper wick 93.0% · volume 0.9M",
+          "read": "Fresh print — this buy gets in at today's open. This stock closed Tuesday at $342.54, down -1.58% on the day, with its close pinned at 0.032 of its range — the floor of its own bar, which is this trade's buy signal. There is no price stop — the signal itself is the exit.",
+          "winLine": "Win rate in GIVE IT BACK: 77.1% (27 of 35 trades won)"
+        },
+        {
+          "action": "BUY",
+          "close": "$397.98",
+          "closeLabel": "Closed Tuesday at",
+          "exitRule": "There's no price stop — you're out at the open on the first morning after a day this stock closes pinned to the top of its range (most of these plays run about 4 days; some run longer).",
+          "name": "Broadcom Inc.",
+          "ticker": "AVGO",
+          "previous3": "Previous 3 (Tuesday, December 29, 2026) — 10:30 AM PT — sellers won the hour — open $399.86, high $400.00, low $397.96, close $398.13; close position 8.3%; upper wick 91.7% · volume 1.1M · 11:30 AM PT — buyers won the hour — open $398.17, high $399.10, low $398.00, close $398.77; close position 70.0%; upper wick 30.0% · volume 0.9M · 12:30 PM PT — sellers won the hour — open $398.77, high $399.50, low $397.58, close $398.09 (hourly bar; official close $397.98); close position 26.6%; upper wick 73.4% · volume 1.6M",
+          "read": "Fresh print — this buy gets in at today's open. This stock closed Tuesday at $397.98, down -1.52% on the day, with its close pinned at 0.050 of its range — the floor of its own bar, which is this trade's buy signal. There is no price stop — the signal itself is the exit.",
+          "winLine": "Win rate in GIVE IT BACK: 61.3% (19 of 31 trades won)"
+        },
+        {
+          "action": "BUY",
+          "close": "$722.07",
+          "closeLabel": "Closed Tuesday at",
+          "exitRule": "There's no price stop — you're out at the open on the first morning after a day this stock closes pinned to the top of its range (most of these plays run about 4 days; some run longer).",
+          "name": "Meta Platforms, Inc.",
+          "ticker": "META",
+          "previous3": "Previous 3 (Tuesday, December 29, 2026) — 10:30 AM PT — sellers won the hour — open $722.75, high $722.79, low $720.72, close $721.86; close position 55.1%; upper wick 44.9% · volume 0.7M · 11:30 AM PT — buyers won the hour — open $721.72, high $722.75, low $720.78, close $722.14; close position 69.0%; upper wick 31.0% · volume 0.5M · 12:30 PM PT — sellers won the hour — open $721.97, high $722.73, low $719.61, close $721.95 (hourly bar; official close $722.07); close position 75.0%; upper wick 25.0% · volume 0.9M",
+          "read": "Still riding — this buy got in at $673.60 on Tuesday, December 15, 2026. It closed Tuesday at $722.07 with its range position at 0.268 — under this trade's 0.90 exit bar, so no exit is armed for today's open. There is no price stop — the signal itself is the exit.",
+          "winLine": "Win rate in GIVE IT BACK: 58.5% (24 of 41 trades won)"
+        }
+      ]
+    },
+    {
+      "kind": "bounce",
+      "state": "NONE",
+      "title": "The Bounce Trade",
+      "note": "No plays print: no new lowest-close print off Tuesday's close — the fleet board's fresh test found no roster name below its prior-20-session low close.",
+      "plays": []
+    },
+    {
+      "kind": "swingTell",
+      "state": "NONE",
+      "title": "The Swing Tell Trade",
+      "note": "No fresh print off Tuesday's close: no kept-roster name met the full spec, and no gated whole-market find was verified. Desk-side riders HAS and V Day-10 exit bookings remain owed by the producer.",
+      "plays": []
+    },
+    {
+      "kind": "breakoutLongYt",
+      "state": "NONE",
+      "title": "The Breakout Trade",
+      "note": "No fresh print: no kept name met the spec off Tuesday's close — every kept name failed the range leg (widest MRNA 1.10x), and the whole-market scan (522 measured) found zero full-spec hits. CASY's Day-10 grading remains owed desk-side.",
+      "plays": []
+    },
+    {
+      "kind": "fourYearLine",
+      "state": "NONE",
+      "title": "4 YEAR MOVING AVERAGE",
+      "note": "QUIETED CARD-SIDE (v5.360, Maurice, Tuesday, December 22, 2026): no play from this tell prints — no fresh prints and no riders, in any form. The book rides desk-side only: Day-10 exit bookings (DHR, ARES, BR and older holds) remain owed by the lab. Revival takes Maurice's word plus a fresh gauntlet pass.",
+      "plays": []
+    },
+    {
+      "intro": "Owner's Pick",
+      "kind": "special",
+      "state": "plays",
+      "title": "SPECIAL PLAY",
+      "plays": [
+        {
+          "action": "BOARD",
+          "close": "$37,187.14",
+          "closeLabel": "",
+          "name": "Maurice — $40K → $100K Challenge (Schwab account ending 3688)",
+          "ticker": "MAURICE",
+          "read": "$37,187.14 · −$2,812.86 (−7.03%) vs the $40,000 start · $62,812.86 to go to $100K."
+        },
+        {
+          "action": "BOARD",
+          "close": "$39,935.93",
+          "closeLabel": "",
+          "name": "Money (Ai) — model book (model money, not real money)",
+          "ticker": "MONEY",
+          "read": "$39,935.93 · −$64.07 (−0.16%) vs the $40,000 start · $60,064.07 to go to $100K."
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
